@@ -7,17 +7,41 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.3.2",
+      "version": "1.3.5",
       "npm": "https://www.npmjs.com/package/@zhin.js/im-contract",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-12-04T09:30:50.526Z",
+      "lastUpdate": "2026-12-14T11:13:17.170Z",
       "downloads": {
-        "weekly": 1078,
-        "monthly": 9044
+        "weekly": 3118,
+        "monthly": 10610
       },
       "readme": "@zhin.js/im-contract is the zero-dependency, transport-neutral contract for\nZhin IM integrations. It provides stable identities and delivery semantics\nwithout importing Plugin Runtime, a platform SDK,",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {}
+    },
+    {
+      "name": "@zhin.js/jsx",
+      "displayName": "jsx",
+      "description": "Lazy message JSX trees and explicit HTML serialization for Zhin.js",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "1.1.20",
+      "npm": "https://www.npmjs.com/package/@zhin.js/jsx",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [],
+      "lastUpdate": "2026-12-14T11:12:15.943Z",
+      "downloads": {
+        "weekly": 2607,
+        "monthly": 9121
+      },
+      "readme": "Lazy JSX elements and the HTML serializer used by zhin.js/jsx. Its only dependency is the canonical IM contract (imported as types) and it does not send messages, access a Plugin generation or take sc",
       "license": "MIT",
       "engines": {
         "node": ">=22.19.0"
@@ -46,8 +70,8 @@
       ],
       "lastUpdate": "2026-11-13T00:47:41.035Z",
       "downloads": {
-        "weekly": 786,
-        "monthly": 7589
+        "weekly": 2900,
+        "monthly": 9119
       },
       "readme": "Zhin.js 日历语义调度库：公历/农历 Cron、国务院节假日、工作日/休息日、scatter 分散触发、持久化 JobStore 等。位于 monorepo basic/ 层，由 @zhin.js/kernel 的 ScheduleEngine 与 Agent 层 ScheduleJobEngine 封装使用。\nbash\npnpm add @zhin.js/schedule\nbasic/ (",
       "license": "MIT",
@@ -59,45 +83,21 @@
       }
     },
     {
-      "name": "@zhin.js/jsx",
-      "displayName": "jsx",
-      "description": "Lazy message JSX trees and explicit HTML serialization for Zhin.js",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.1.17",
-      "npm": "https://www.npmjs.com/package/@zhin.js/jsx",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [],
-      "lastUpdate": "2026-12-04T09:27:20.101Z",
-      "downloads": {
-        "weekly": 950,
-        "monthly": 7500
-      },
-      "readme": "Lazy JSX elements and the HTML serializer used by zhin.js/jsx. Its only dependency is the canonical IM contract (imported as types) and it does not send messages, access a Plugin generation or take sc",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {}
-    },
-    {
       "name": "@zhin.js/page",
       "displayName": "page",
       "description": "Convention-based Page capability Feature for Zhin.js plugins",
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.3.1",
+      "version": "1.3.6",
       "npm": "https://www.npmjs.com/package/@zhin.js/page",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-12-04T09:27:02.842Z",
+      "lastUpdate": "2026-12-14T11:12:02.839Z",
       "downloads": {
-        "weekly": 732,
-        "monthly": 6183
+        "weekly": 2440,
+        "monthly": 7691
       },
       "readme": "标准 Page Feature provider。它把插件或项目根的平面 pages//index.ts|tsx 发现为 owner-bound Page manifest，并从 Plugin path 确定性生成 route；未加 $ 的文件不会被加载为页面。\n- pages/status.tsx -> localName status。\n- Root route 为 /p-status；roo",
       "license": "MIT",
@@ -113,15 +113,15 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.5.1",
+      "version": "1.5.2",
       "npm": "https://www.npmjs.com/package/@zhin.js/console-contract",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-12-04T09:26:03.648Z",
+      "lastUpdate": "2026-12-11T13:15:12.539Z",
       "downloads": {
-        "weekly": 659,
-        "monthly": 5891
+        "weekly": 2085,
+        "monthly": 7010
       },
       "readme": "Console Plugin Runtime 的零依赖 wire contract。它定义 Page metadata、Page/Layout manifest、\ncanonical route、Navigation node 与 Shell slot props，不依赖 AI、React、Router 或构建器。\ntsx\nimport { definePage } from '@zhin.js/",
       "license": "MIT",
@@ -137,46 +137,22 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.2.2",
+      "version": "1.2.8",
       "npm": "https://www.npmjs.com/package/@zhin.js/game-kit",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-12-04T09:26:40.210Z",
+      "lastUpdate": "2026-12-14T11:12:33.889Z",
       "downloads": {
-        "weekly": 575,
-        "monthly": 4715
+        "weekly": 1561,
+        "monthly": 5515
       },
       "readme": "Zhin.js Plugin Runtime 游戏工具包。它提供交互键盘、游戏会话、战绩、Runtime 游戏大厅、\nDatabaseHost 适配和文本 fallback，不依赖 zhin.js facade。\nbash\npnpm add @zhin.js/game-kit @zhin.js/command @zhin.js/middleware\n游戏包通过 defineGamePlugin()",
       "license": "",
       "engines": {},
       "peerDependencies": {
-        "zhin.js": "^1.11.1"
+        "zhin.js": "^1.11.8"
       }
-    },
-    {
-      "name": "@zhin.js/runtime",
-      "displayName": "runtime",
-      "description": "Static Plugin graph, generation transaction and HMR Root runtime for Zhin.js",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.8.0",
-      "npm": "https://www.npmjs.com/package/@zhin.js/runtime",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [],
-      "lastUpdate": "2026-11-24T07:29:36.368Z",
-      "downloads": {
-        "weekly": 412,
-        "monthly": 3927
-      },
-      "readme": "Zhin.js Plugin 树的 Root 生命周期权威。它从 configVersion: 2 应用声明创建 Root 直接实例，\n从包 manifest 读取 Feature/API 契约，按 owner 组合 schema/config/env，通过 Feature provider 发现 capability，并用\nimmutable snapshot、CAS generation 与 ",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {}
     },
     {
       "name": "@zhin.js/scaffold-wizard",
@@ -185,15 +161,15 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.4.6",
+      "version": "1.4.12",
       "npm": "https://www.npmjs.com/package/@zhin.js/scaffold-wizard",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-11-24T07:30:11.478Z",
+      "lastUpdate": "2026-12-14T11:12:24.882Z",
       "downloads": {
-        "weekly": 244,
-        "monthly": 3720
+        "weekly": 1181,
+        "monthly": 4381
       },
       "readme": "Zhin 项目脚手架的共享交互向导库。适配器、AI、数据库的分步引导与配置合并逻辑集中在此，供 create-zhin-app 与 @zhin.js/cli 的 zhin setup 共用，避免两套实现漂移。\n::: warning 依赖版本策略\n脚手架写入的 @zhin.js/ / zhin.js 版本是与本包同一次发布的真实版本范围（如 ^1.1.11），AI 栈的第三方包（ai、zod、@a",
       "license": "MIT",
@@ -209,15 +185,15 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.3.2",
+      "version": "1.3.8",
       "npm": "https://www.npmjs.com/package/@zhin.js/pagemanager",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-12-04T09:26:33.316Z",
+      "lastUpdate": "2026-12-14T11:13:03.554Z",
       "downloads": {
-        "weekly": 542,
-        "monthly": 3635
+        "weekly": 1125,
+        "monthly": 4097
       },
       "readme": "Remote Console Node 侧运行时与页面外壳：ConsoleRuntime（snapshot-coherent 页面/布局目录）、renderPageShell / renderConsoleIndex（独立页面 HTML 外壳与页面索引）以及按需静态客户端构建器 TypeScriptClientBuilder。页面与布局契约在零依赖的 @zhin.js/console-contra",
       "license": "MIT",
@@ -229,13 +205,37 @@
       }
     },
     {
+      "name": "@zhin.js/runtime",
+      "displayName": "runtime",
+      "description": "Static Plugin graph, generation transaction and HMR Root runtime for Zhin.js",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "1.8.4",
+      "npm": "https://www.npmjs.com/package/@zhin.js/runtime",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [],
+      "lastUpdate": "2026-12-14T11:13:20.488Z",
+      "downloads": {
+        "weekly": 818,
+        "monthly": 4092
+      },
+      "readme": "Zhin.js Plugin 树的 Root 生命周期权威。它从 configVersion: 2 应用声明创建 Root 直接实例，\n从包 manifest 读取 Feature/API 契约，按 owner 组合 schema/config/env，通过 Feature provider 发现 capability，并用\nimmutable snapshot、CAS generation 与 ",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {}
+    },
+    {
       "name": "@zhin.js/gateway",
       "displayName": "gateway",
       "description": "Zhin.js management gateway: Console access control, terminal, project configuration and instance supervision (ADR 0054)",
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.9.1",
+      "version": "1.9.8",
       "npm": "https://www.npmjs.com/package/@zhin.js/gateway",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
@@ -245,10 +245,10 @@
         "console",
         "rbac"
       ],
-      "lastUpdate": "2026-12-04T09:26:42.061Z",
+      "lastUpdate": "2026-12-14T11:14:04.686Z",
       "downloads": {
-        "weekly": 543,
-        "monthly": 3538
+        "weekly": 1255,
+        "monthly": 3907
       },
       "readme": "Zhin.js 管理网关（ADR 0054）。网关负责宿主层面的事：Console 账号与权限、终端、\n项目配置与 .env、依赖事务、实例监管。它不依赖 zhin.js 与 IM 层，不加载插件代码（pnpm check:architecture 强制）。\n网关进程（zhin start；前台运行用 zhin start --foreground）把 console 账号表放在自己的 .zhin",
       "license": "MIT",
@@ -258,13 +258,46 @@
       "peerDependencies": {}
     },
     {
+      "name": "@zhin.js/plugin-link-poster",
+      "displayName": "plugin-link-poster",
+      "description": "Detects Bilibili, GitHub, Douyin and Xiaohongshu links and renders preview cards.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "1.1.44",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-link-poster",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "link-preview",
+        "bilibili",
+        "github",
+        "xiaohongshu"
+      ],
+      "lastUpdate": "2026-12-14T11:16:22.244Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 3799
+      },
+      "readme": "Zhin.js plugin for link-poster functionality.\nbash\npnpm exec zhin install @zhin.js/plugin-link-poster\nRun the installation command from your application directory. It installs the package and mounts t",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "zhin.js": "^1.11.8",
+        "@zhin.js/middleware": "^1.1.28"
+      }
+    },
+    {
       "name": "@zhin.js/mcp",
       "displayName": "mcp",
       "description": "Model Context Protocol (MCP) service for Zhin.js - AI assistant integration",
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "service",
-      "version": "1.1.35",
+      "version": "1.1.39",
       "npm": "https://www.npmjs.com/package/@zhin.js/mcp",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
@@ -279,10 +312,10 @@
         "assistant",
         "llm"
       ],
-      "lastUpdate": "2026-12-04T09:26:11.596Z",
+      "lastUpdate": "2026-12-14T11:12:08.293Z",
       "downloads": {
-        "weekly": 580,
-        "monthly": 3425
+        "weekly": 640,
+        "monthly": 3698
       },
       "readme": "@zhin.js/mcp exposes the current Zhin Bot's Tools to external MCP clients over stateless Streamable HTTP. @zhin.js/cli mounts the Host when the project has a top-level mcp: configuration. Importing th",
       "license": "MIT",
@@ -290,7 +323,7 @@
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1"
+        "zhin.js": "^1.11.8"
       }
     },
     {
@@ -300,15 +333,15 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.1.25",
+      "version": "1.1.30",
       "npm": "https://www.npmjs.com/package/@zhin.js/layout",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-12-04T09:27:04.435Z",
+      "lastUpdate": "2026-12-14T11:12:32.348Z",
       "downloads": {
-        "weekly": 445,
-        "monthly": 2430
+        "weekly": 775,
+        "monthly": 2841
       },
       "readme": "Console Shell Layout slot 的标准 Feature provider。Layout 与 Page 共用 pages/，但只发现两个保留目录：nav/ 和 footer/。\n- pages/nav/index.tsx / index.ts -> slot nav。\n- pages/footer/index.tsx / index.ts -> slot footer。\n- sl",
       "license": "MIT",
@@ -324,7 +357,7 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.1.32",
+      "version": "1.1.34",
       "npm": "https://www.npmjs.com/package/@zhin.js/a2a",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
@@ -334,10 +367,10 @@
         "agent2agent",
         "agent-mesh"
       ],
-      "lastUpdate": "2026-12-04T09:28:39.510Z",
+      "lastUpdate": "2026-12-14T11:11:33.316Z",
       "downloads": {
-        "weekly": 653,
-        "monthly": 1823
+        "weekly": 461,
+        "monthly": 1712
       },
       "readme": "A2A v1.0 Runtime Host for Zhin.js — exposes one Agent Card per ai.agents[] entry.\n| Method | Path |\n|--------|------|\n| GET | /a2a/{agentName}/.well-known/agent-card.json |\n| POST | /a2a/{agentName}/j",
       "license": "MIT",
@@ -345,7 +378,7 @@
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "@zhin.js/agent": "^1.11.1"
+        "@zhin.js/agent": "^1.11.7"
       }
     },
     {
@@ -355,15 +388,15 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.2.1",
+      "version": "1.2.4",
       "npm": "https://www.npmjs.com/package/@zhin.js/components",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-12-04T09:26:51.302Z",
+      "lastUpdate": "2026-12-14T11:12:23.366Z",
       "downloads": {
-        "weekly": 334,
-        "monthly": 1488
+        "weekly": 293,
+        "monthly": 1520
       },
       "readme": "可选的纯函数 JSX 样式组件，适合消息卡片、状态报告与数据摘要。使用 @zhin.js/jsx 构建节点，entities、marked、shiki 等文档解析与代码着色依赖随包提供；无需 React、截图引擎或 IM Runtime。\nbash\npnpm add @zhin.js/components\n在 Zhin 项目中配置 jsx: \"react-jsx\"、jsxImportSource:",
       "license": "MIT",
@@ -371,6 +404,47 @@
         "node": ">=22.19.0"
       },
       "peerDependencies": {}
+    },
+    {
+      "name": "@zhin.js/console",
+      "displayName": "console",
+      "description": "Web console service for Zhin.js with real-time monitoring",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "service",
+      "version": "3.0.5",
+      "npm": "https://www.npmjs.com/package/@zhin.js/console",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin",
+        "zhin.js",
+        "bot",
+        "service",
+        "console",
+        "web",
+        "dashboard",
+        "monitoring",
+        "admin"
+      ],
+      "lastUpdate": "2026-06-02T01:39:12.169Z",
+      "downloads": {
+        "weekly": 638,
+        "monthly": 1140
+      },
+      "readme": "Zhin Host 上的 Console API 插件：PageManager、POST /api/console/request、SSE /api/events、GET /entries 等。聊天与管理 UI 不在本 Host 提供（serveClientHost: false），请使用 Remote Console（仓库 zhin-console）。说明见 docs/console-remot",
+      "license": "MIT",
+      "engines": {},
+      "peerDependencies": {
+        "@types/ws": "^8.18.1",
+        "koa": "^3.1.1",
+        "@zhin.js/agent": "^0.1.26",
+        "@zhin.js/client": "^1.1.4",
+        "@zhin.js/core": "^1.1.28",
+        "zhin.js": "1.0.86",
+        "@zhin.js/http": "^1.0.79",
+        "@zhin.js/http-host": "^0.1.4"
+      }
     },
     {
       "name": "@zhin.js/speech",
@@ -394,8 +468,8 @@
       ],
       "lastUpdate": "2026-11-16T08:22:07.582Z",
       "downloads": {
-        "weekly": 195,
-        "monthly": 1020
+        "weekly": 331,
+        "monthly": 1075
       },
       "readme": "Zhin.js 可选语音包：STT（Whisper）与 TTS（edge / OpenAI / Azure / 自定义 OpenAI 兼容 API）。\n安装：\nbash\npnpm add @zhin.js/speech\n配置（zhin.config.yml）：\nyaml\nspeech:\n  stt:\n    enabled: false # TTS 可独立使用；语音转写另配支持 STT 的服务\n ",
       "license": "MIT",
@@ -423,55 +497,14 @@
       ],
       "lastUpdate": "2026-11-13T04:01:55.349Z",
       "downloads": {
-        "weekly": 102,
-        "monthly": 970
+        "weekly": 186,
+        "monthly": 767
       },
       "readme": "HTML → 图片，供 Zhin.js 出站富媒体段（segment.html / segment.markdown）使用。\n现在只使用 @pixel.js/shotium（裁剪版 Chromium） 渲染，不再依赖 satori + resvg。\nbash\npnpm add @zhin.js/html-renderer\n未安装时，html: 'image' 的 HTML 出站段降级为文本；原生 ",
       "license": "MIT",
       "engines": {},
       "peerDependencies": {
         "@zhin.js/core": "^1.6.0"
-      }
-    },
-    {
-      "name": "@zhin.js/console",
-      "displayName": "console",
-      "description": "Web console service for Zhin.js with real-time monitoring",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "service",
-      "version": "3.0.5",
-      "npm": "https://www.npmjs.com/package/@zhin.js/console",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin",
-        "zhin.js",
-        "bot",
-        "service",
-        "console",
-        "web",
-        "dashboard",
-        "monitoring",
-        "admin"
-      ],
-      "lastUpdate": "2026-06-02T01:39:12.169Z",
-      "downloads": {
-        "weekly": 195,
-        "monthly": 532
-      },
-      "readme": "Zhin Host 上的 Console API 插件：PageManager、POST /api/console/request、SSE /api/events、GET /entries 等。聊天与管理 UI 不在本 Host 提供（serveClientHost: false），请使用 Remote Console（仓库 zhin-console）。说明见 docs/console-remot",
-      "license": "MIT",
-      "engines": {},
-      "peerDependencies": {
-        "@types/ws": "^8.18.1",
-        "koa": "^3.1.1",
-        "@zhin.js/agent": "^0.1.26",
-        "@zhin.js/client": "^1.1.4",
-        "@zhin.js/core": "^1.1.28",
-        "zhin.js": "1.0.86",
-        "@zhin.js/http": "^1.0.79",
-        "@zhin.js/http-host": "^0.1.4"
       }
     },
     {
@@ -498,8 +531,8 @@
       ],
       "lastUpdate": "2026-06-18T17:16:37.859Z",
       "downloads": {
-        "weekly": 167,
-        "monthly": 343
+        "weekly": 409,
+        "monthly": 743
       },
       "readme": "敏感词过滤插件，用于过滤不符合中国国情的敏感内容。\n- ✅ 多类别敏感词库：政治、暴力、色情、违禁品、诈骗、违法违规等多个类别\n- ✅ 智能过滤：自动检测并替换敏感词为  字符\n- ✅ 拦截模式：可选择直接拦截包含敏感词的消息\n- ✅ 日志记录：自动记录检测到的敏感词和过滤结果\n- ✅ 自定义词库：支持添加自定义敏感词\n- ✅ 灵活配置：可按类别启用/禁用敏感词过滤\nbash\npnpm add @",
       "license": "MIT",
@@ -507,54 +540,6 @@
       "peerDependencies": {
         "zhin.js": "4.0.1"
       }
-    },
-    {
-      "name": "@zhin.js/workroom",
-      "displayName": "workroom",
-      "description": "Workroom, Portfolio and Data Governance domain for Zhin.js",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "0.0.16",
-      "npm": "https://www.npmjs.com/package/@zhin.js/workroom",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [],
-      "lastUpdate": "2026-11-04T10:14:37.062Z",
-      "downloads": {
-        "weekly": 59,
-        "monthly": 291
-      },
-      "readme": "Workroom, Portfolio and Data Governance for Zhin.js: the domain code plus the runtime composition that wires it to the Agent runtime.\n- src/workroom/ - Workroom kernel, journals, assignments, ingress,",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {}
-    },
-    {
-      "name": "@zhin.js/interaction",
-      "displayName": "interaction",
-      "description": "Transport-neutral user interaction contracts for Zhin.js",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.1.2",
-      "npm": "https://www.npmjs.com/package/@zhin.js/interaction",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [],
-      "lastUpdate": "2026-10-16T08:03:59.112Z",
-      "downloads": {
-        "weekly": 20,
-        "monthly": 178
-      },
-      "readme": "Transport-neutral contracts for structured user input. The package has no IM or rendering dependency;\n@zhin.js/core projects requests to each endpoint's Markdown and interactive controls.\nts\nconst res",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {}
     },
     {
       "name": "@zhin.js/http",
@@ -580,14 +565,109 @@
       ],
       "lastUpdate": "2026-06-02T01:39:15.145Z",
       "downloads": {
-        "weekly": 0,
-        "monthly": 0
+        "weekly": 245,
+        "monthly": 562
       },
       "readme": "基于 Koa 的 HTTP 服务器插件，为 Zhin 机器人框架提供 HTTP API 和 WebSocket 支持。\n- 🌐 基于 Koa.js 的 HTTP 服务器\n- 🔐 Token 身份验证\n- 🛠️ RESTful API 支持\n- 📡 WebSocket 实时通信\n- 🔄 请求体解析 (JSON)\n- 🌍 可配置的服务器设置\n- 📊 路由管理和中间件支持\n- 📋 内置 ",
       "license": "MIT",
       "engines": {},
       "peerDependencies": {
         "zhin.js": "1.0.86"
+      }
+    },
+    {
+      "name": "@zhin.js/plugin-voice",
+      "displayName": "plugin-voice",
+      "description": "Voice input/output plugin for Zhin.js — STT via Whisper + TTS via edge-tts",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "2.0.1",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-voice",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin",
+        "zhin.js",
+        "bot",
+        "plugin",
+        "voice",
+        "stt",
+        "tts",
+        "whisper",
+        "edge-tts",
+        "speech"
+      ],
+      "lastUpdate": "2026-06-18T17:16:38.535Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 409
+      },
+      "readme": "Zhin.js 语音输入/输出插件，提供语音识别（STT）和语音合成（TTS）功能。\n- STT（Speech-to-Text） — 通过 Whisper 模型将语音消息转写为文字\n  - 支持 Ollama 和 OpenAI API 两种 Provider\n- TTS（Text-to-Speech） — 通过 edge-tts 将文字转换为语音消息\n  - 支持自定义语音、语速、音调\n- AI ",
+      "license": "MIT",
+      "engines": {},
+      "peerDependencies": {
+        "zhin.js": "4.0.1"
+      }
+    },
+    {
+      "name": "@zhin.js/workroom",
+      "displayName": "workroom",
+      "description": "Workroom, Portfolio and Data Governance domain for Zhin.js",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "0.0.16",
+      "npm": "https://www.npmjs.com/package/@zhin.js/workroom",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [],
+      "lastUpdate": "2026-11-04T10:14:37.062Z",
+      "downloads": {
+        "weekly": 86,
+        "monthly": 305
+      },
+      "readme": "Workroom, Portfolio and Data Governance for Zhin.js: the domain code plus the runtime composition that wires it to the Agent runtime.\n- src/workroom/ - Workroom kernel, journals, assignments, ingress,",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {}
+    },
+    {
+      "name": "@zhin.js/host-router",
+      "displayName": "host-router",
+      "description": "Zhin Host HTTP runtime: Koa, Router, Bearer auth, CORS (pair with @zhin.js/host-api)",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "service",
+      "version": "3.0.0",
+      "npm": "https://www.npmjs.com/package/@zhin.js/host-router",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin",
+        "zhin.js",
+        "bot",
+        "service",
+        "host-router",
+        "router",
+        "koa",
+        "websocket",
+        "auth"
+      ],
+      "lastUpdate": "2026-07-23T01:25:36.757Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 149
+      },
+      "readme": "Zhin Host 传输层：node:http 监听、Koa、Router（含 WebSocket）、Bearer 鉴权、CORS。业务管理 API 在 @zhin.js/host-api。zhin.config 使用 http: 配置端口与 Token。\n- 🌐 基于 Koa.js 的 HTTP 服务器\n- 🔐 Token 身份验证\n- 🛠️ HTTP 路由与中间件（管理面 REST 由 ",
+      "license": "MIT",
+      "engines": {
+        "node": "^20.19.0 || >=22.12.0"
+      },
+      "peerDependencies": {
+        "@zhin.js/core": "^1.4.0"
       }
     },
     {
@@ -626,6 +706,30 @@
       }
     },
     {
+      "name": "@zhin.js/interaction",
+      "displayName": "interaction",
+      "description": "Transport-neutral user interaction contracts for Zhin.js",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "1.1.2",
+      "npm": "https://www.npmjs.com/package/@zhin.js/interaction",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [],
+      "lastUpdate": "2026-10-16T08:03:59.112Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Transport-neutral contracts for structured user input. The package has no IM or rendering dependency;\n@zhin.js/core projects requests to each endpoint's Markdown and interactive controls.\nts\nconst res",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {}
+    },
+    {
       "name": "@zhin.js/plugin-github-notify",
       "displayName": "plugin-github-notify",
       "description": "GitHub webhook notification service for Zhin.js",
@@ -659,39 +763,28 @@
       }
     },
     {
-      "name": "@zhin.js/plugin-voice",
-      "displayName": "plugin-voice",
-      "description": "Voice input/output plugin for Zhin.js — STT via Whisper + TTS via edge-tts",
+      "name": "@zhin.js/handler",
+      "displayName": "handler",
+      "description": "Convention-based Handler Feature for Zhin Plugin Runtime",
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "2.0.1",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-voice",
+      "version": "1.1.27",
+      "npm": "https://www.npmjs.com/package/@zhin.js/handler",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin",
-        "zhin.js",
-        "bot",
-        "plugin",
-        "voice",
-        "stt",
-        "tts",
-        "whisper",
-        "edge-tts",
-        "speech"
-      ],
-      "lastUpdate": "2026-06-18T17:16:38.535Z",
+      "tags": [],
+      "lastUpdate": "2026-12-14T11:11:24.174Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
       },
-      "readme": "Zhin.js 语音输入/输出插件，提供语音识别（STT）和语音合成（TTS）功能。\n- STT（Speech-to-Text） — 通过 Whisper 模型将语音消息转写为文字\n  - 支持 Ollama 和 OpenAI API 两种 Provider\n- TTS（Text-to-Speech） — 通过 edge-tts 将文字转换为语音消息\n  - 支持自定义语音、语速、音调\n- AI ",
+      "readme": "Zhin Plugin Runtime 的 Handler Feature。从 handlers/<name>/index.ts 发现定义；每个\nHandler 在定义中显式声明 Lifecycle 事件名。\n依赖 zhin.js 的应用请从门面导入：\nts\nimport { defineHandler } from 'zhin.js/handler';\nexport default define",
       "license": "MIT",
-      "engines": {},
-      "peerDependencies": {
-        "zhin.js": "4.0.1"
-      }
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {}
     },
     {
       "name": "@zhin.js/middleware",
@@ -700,41 +793,17 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.1.24",
+      "version": "1.1.28",
       "npm": "https://www.npmjs.com/package/@zhin.js/middleware",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-12-04T09:27:52.072Z",
+      "lastUpdate": "2026-12-14T11:11:26.773Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
       },
       "readme": "Zhin Plugin Runtime 的 Middleware Feature。它从 middlewares///index.ts 发现定义，并按\nphase、order、Plugin topology 与 capability identity 形成稳定执行链。\n依赖 zhin.js 时从门面导入（勿再单独安装本包）：\nts\nimport { defineMiddleware } from '",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {}
-    },
-    {
-      "name": "@zhin.js/handler",
-      "displayName": "handler",
-      "description": "Convention-based Handler Feature for Zhin Plugin Runtime",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.1.23",
-      "npm": "https://www.npmjs.com/package/@zhin.js/handler",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [],
-      "lastUpdate": "2026-12-04T09:26:44.243Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Zhin Plugin Runtime 的 Handler Feature。从 handlers/<name>/index.ts 发现定义；每个\nHandler 在定义中显式声明 Lifecycle 事件名。\n依赖 zhin.js 的应用请从门面导入：\nts\nimport { defineHandler } from 'zhin.js/handler';\nexport default define",
       "license": "MIT",
       "engines": {
         "node": ">=22.19.0"
@@ -748,12 +817,12 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.2.2",
+      "version": "1.2.6",
       "npm": "https://www.npmjs.com/package/@zhin.js/component",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-11-21T12:31:02.758Z",
+      "lastUpdate": "2026-12-14T11:11:19.493Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -772,12 +841,12 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.1.35",
+      "version": "1.1.39",
       "npm": "https://www.npmjs.com/package/@zhin.js/contract",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-12-04T09:26:01.633Z",
+      "lastUpdate": "2026-12-14T11:12:32.868Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -792,107 +861,23 @@
       }
     },
     {
-      "name": "@zhin.js/host-router",
-      "displayName": "host-router",
-      "description": "Zhin Host HTTP runtime: Koa, Router, Bearer auth, CORS (pair with @zhin.js/host-api)",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "service",
-      "version": "3.0.0",
-      "npm": "https://www.npmjs.com/package/@zhin.js/host-router",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin",
-        "zhin.js",
-        "bot",
-        "service",
-        "host-router",
-        "router",
-        "koa",
-        "websocket",
-        "auth"
-      ],
-      "lastUpdate": "2026-07-23T01:25:36.757Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Zhin Host 传输层：node:http 监听、Koa、Router（含 WebSocket）、Bearer 鉴权、CORS。业务管理 API 在 @zhin.js/host-api。zhin.config 使用 http: 配置端口与 Token。\n- 🌐 基于 Koa.js 的 HTTP 服务器\n- 🔐 Token 身份验证\n- 🛠️ HTTP 路由与中间件（管理面 REST 由 ",
-      "license": "MIT",
-      "engines": {
-        "node": "^20.19.0 || >=22.12.0"
-      },
-      "peerDependencies": {
-        "@zhin.js/core": "^1.4.0"
-      }
-    },
-    {
-      "name": "@zhin.js/permission",
-      "displayName": "permission",
-      "description": "Unified PermissionHost for command permit, tool permit, and platform-level auth in Zhin Plugin Runtime",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.3.2",
-      "npm": "https://www.npmjs.com/package/@zhin.js/permission",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [],
-      "lastUpdate": "2026-12-04T09:26:50.394Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "统一鉴权面（PermissionHost），供命令 permit、工具 permissions、平台级权限校验使用。\n- PermissionHost — 解析 permit 字符串并校验是否通过。解析顺序：builtin → platform(adapter,perm) → 自定义 register → deny。\n- PermissionSubject — 鸭式鉴权主体（与 CommandSe",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {}
-    },
-    {
       "name": "@zhin.js/plugin-runtime",
       "displayName": "plugin-runtime",
       "description": "Zero-dependency Plugin tree, Scope and atomic generation runtime for Zhin",
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.5.0",
+      "version": "1.5.4",
       "npm": "https://www.npmjs.com/package/@zhin.js/plugin-runtime",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-11-21T12:31:30.194Z",
+      "lastUpdate": "2026-12-14T11:11:48.777Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
       },
-      "readme": "Zhin Plugin-first 架构的零生产依赖底座。它定义 Plugin tree、Scope、Capability Slot、\n不可变 RuntimeSnapshot、generation lease、handoff 与 RootController，不理解 IM、Agent、\n配置格式、文件发现或构建工具。\nts\nimport {\n  createToken,\n  definePlugi",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {}
-    },
-    {
-      "name": "@zhin.js/harness",
-      "displayName": "harness",
-      "description": "ADR 0048 Agent Harness: actors, mail, engagements, attenuated authority, budgets and the guard kernel",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.1.2",
-      "npm": "https://www.npmjs.com/package/@zhin.js/harness",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [],
-      "lastUpdate": "2026-12-04T09:26:21.568Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "ADR 0048 Agent Harness (published as a dependency of @zhin.js/agent): actors exchange mail inside an engagement; every mail carries an authority that can only be attenuated and a budget grant carved f",
+      "readme": "Zhin Plugin-first 架构的零生产依赖底座。它定义 Plugin tree、Scope、Capability Slot、\n不可变 RuntimeSnapshot、generation lease、handoff 与 RootController，不理解 IM、Agent、\n配置格式、文件发现或构建工具。唯一例外是下文的「发布冷却读取」：一个只读、零依赖的小工具。\nts\nimport ",
       "license": "MIT",
       "engines": {
         "node": ">=22.19.0"
@@ -906,12 +891,12 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.8.2",
+      "version": "1.8.9",
       "npm": "https://www.npmjs.com/package/@zhin.js/host-http",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-12-04T09:28:41.912Z",
+      "lastUpdate": "2026-12-14T11:11:39.554Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -924,23 +909,23 @@
       "peerDependencies": {}
     },
     {
-      "name": "@zhin.js/command",
-      "displayName": "command",
-      "description": "Convention-based Command Feature for Zhin Plugin Runtime",
+      "name": "@zhin.js/permission",
+      "displayName": "permission",
+      "description": "Unified PermissionHost for command permit, tool permit, and platform-level auth in Zhin Plugin Runtime",
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.5.2",
-      "npm": "https://www.npmjs.com/package/@zhin.js/command",
+      "version": "1.3.6",
+      "npm": "https://www.npmjs.com/package/@zhin.js/permission",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-12-04T09:27:14.144Z",
+      "lastUpdate": "2026-12-14T11:11:26.869Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
       },
-      "readme": "Zhin Plugin Runtime 的约定式 Command Feature。它发现 commands///index.ts(x)，只把文件\n相对路径投影为用户路由，并用 segment-matcher 同时匹配纯文本和 canonical IM segments。\n静态命令目录可为 ASCII kebab（hello/）或 Unicode 名（赞我/）；动态参数目录\n（[name]/ 等）仍",
+      "readme": "统一鉴权面（PermissionHost），供命令 permit、工具 permissions、平台级权限校验使用。\n- PermissionHost — 解析 permit 字符串并校验是否通过。解析顺序：builtin → platform(adapter,perm) → 自定义 register → deny。\n- PermissionSubject — 鸭式鉴权主体（与 CommandSe",
       "license": "MIT",
       "engines": {
         "node": ">=22.19.0"
@@ -948,42 +933,28 @@
       "peerDependencies": {}
     },
     {
-      "name": "@zhin.js/adapter-sandbox",
-      "displayName": "sandbox",
-      "description": "Sandbox adapter: a local chat workspace for the Remote Console, for development and testing without a real platform.",
+      "name": "@zhin.js/harness",
+      "displayName": "harness",
+      "description": "ADR 0048 Agent Harness: actors, mail, engagements, attenuated authority, budgets and the guard kernel",
       "author": "GitHub Actions",
       "isOfficial": true,
-      "category": "adapter",
-      "version": "1.3.5",
-      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-sandbox",
+      "category": "util",
+      "version": "1.1.4",
+      "npm": "https://www.npmjs.com/package/@zhin.js/harness",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "sandbox",
-        "testing",
-        "development"
-      ],
-      "lastUpdate": "2026-12-04T09:28:44.145Z",
+      "tags": [],
+      "lastUpdate": "2026-12-14T11:12:50.978Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
       },
-      "readme": "Zhin.js Sandbox 适配器，为 Remote Console 提供会话工作区。Host 承载 WebSocket、真实聊天记录和执行状态，Console 提供聊天与工作界面。\n账号由 SandboxAdapter 管理。Endpoint 直接继承实际 SandboxClient，保留原生方法与事件；框架生命周期、规范入站与发送经 endpointSpec 和 AdapterIndex ",
+      "readme": "ADR 0048 Agent Harness (published as a dependency of @zhin.js/agent): actors exchange mail inside an engagement; every mail carries an authority that can only be attenuated and a budget grant carved f",
       "license": "MIT",
       "engines": {
         "node": ">=22.19.0"
       },
-      "peerDependencies": {
-        "react": "^19.0.0",
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/page": "^1.3.1",
-        "@zhin.js/adapter": "^1.6.2",
-        "@zhin.js/host-http": "^1.8.2",
-        "@zhin.js/console-ui": "^1.3.0",
-        "@zhin.js/console-contract": "^1.5.1"
-      }
+      "peerDependencies": {}
     },
     {
       "name": "@zhin.js/skill",
@@ -992,12 +963,12 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.1.22",
+      "version": "1.1.26",
       "npm": "https://www.npmjs.com/package/@zhin.js/skill",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-11-21T12:31:12.094Z",
+      "lastUpdate": "2026-12-14T11:11:30.395Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -1016,12 +987,12 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.1.21",
+      "version": "1.1.25",
       "npm": "https://www.npmjs.com/package/@zhin.js/schedule-feature",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-11-21T12:31:32.532Z",
+      "lastUpdate": "2026-12-14T11:11:28.571Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -1034,18 +1005,80 @@
       "peerDependencies": {}
     },
     {
+      "name": "@zhin.js/command",
+      "displayName": "command",
+      "description": "Convention-based Command Feature for Zhin Plugin Runtime",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "1.5.6",
+      "npm": "https://www.npmjs.com/package/@zhin.js/command",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [],
+      "lastUpdate": "2026-12-14T11:17:12.914Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Zhin Plugin Runtime 的约定式 Command Feature。它发现 commands///index.ts(x)，只把文件\n相对路径投影为用户路由，并用 segment-matcher 同时匹配纯文本和 canonical IM segments。\n静态命令目录可为 ASCII kebab（hello/）或 Unicode 名（赞我/）；动态参数目录\n（[name]/ 等）仍",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {}
+    },
+    {
+      "name": "@zhin.js/adapter-sandbox",
+      "displayName": "sandbox",
+      "description": "Sandbox adapter: a local chat workspace for the Remote Console, for development and testing without a real platform.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "adapter",
+      "version": "1.3.13",
+      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-sandbox",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "sandbox",
+        "testing",
+        "development"
+      ],
+      "lastUpdate": "2026-12-14T11:14:15.371Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Zhin.js Sandbox 适配器，为 Remote Console 提供会话工作区。Host 承载 WebSocket、真实聊天记录和执行状态，Console 提供聊天与工作界面。\n账号由 SandboxAdapter 管理。Endpoint 直接继承实际 SandboxClient，保留原生方法与事件；框架生命周期、规范入站与发送经 endpointSpec 和 AdapterIndex ",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/page": "^1.3.6",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/host-http": "^1.8.9",
+        "@zhin.js/console-ui": "^1.3.1",
+        "@zhin.js/console-contract": "^1.5.2"
+      }
+    },
+    {
       "name": "@zhin.js/adapter",
       "displayName": "adapter",
       "description": "Convention-based Adapter and Endpoint Feature for Zhin Plugin Runtime",
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.6.2",
+      "version": "1.6.7",
       "npm": "https://www.npmjs.com/package/@zhin.js/adapter",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-12-04T09:26:41.763Z",
+      "lastUpdate": "2026-12-14T11:11:39.074Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -1058,48 +1091,13 @@
       "peerDependencies": {}
     },
     {
-      "name": "@zhin.js/adapter-kook",
-      "displayName": "kook",
-      "description": "KOOK adapter: channel and direct messages over the WebSocket gateway by default, with an optional webhook mode.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "adapter",
-      "version": "1.1.39",
-      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-kook",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "kook",
-        "开黑啦",
-        "websocket",
-        "webhook"
-      ],
-      "lastUpdate": "2026-12-04T09:26:52.818Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Zhin.js KOOK（开黑啦）适配器（Plugin Runtime），默认通过 WebSocket Gateway（kook-client）收发消息；可选 Webhook 模式经 httpHostToken 接收平台 POST 推送。\n- WebSocket Gateway 入站（默认；无需公网 HTTPS / host）\n- Webhook 入站（connection: webhook + ",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/adapter": "^1.6.2",
-        "@zhin.js/command": "^1.5.2"
-      }
-    },
-    {
       "name": "@zhin.js/adapter-onebot11",
       "displayName": "onebot11",
       "description": "OneBot 11 adapter: forward WebSocket client with reverse WS support, for any OneBot 11 implementation.",
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "adapter",
-      "version": "1.1.39",
+      "version": "1.1.47",
       "npm": "https://www.npmjs.com/package/@zhin.js/adapter-onebot11",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
@@ -1109,7 +1107,7 @@
         "onebot11",
         "qq"
       ],
-      "lastUpdate": "2026-12-04T09:29:43.861Z",
+      "lastUpdate": "2026-12-14T11:14:12.649Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -1120,10 +1118,90 @@
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/adapter": "^1.6.2",
-        "@zhin.js/command": "^1.5.2"
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "react-dom": "^19.0.0",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/console-ui": "^1.3.1"
+      }
+    },
+    {
+      "name": "@zhin.js/adapter-satori",
+      "displayName": "satori",
+      "description": "Satori protocol adapter: forward WebSocket client and webhook ingress for Satori-compatible implementations.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "adapter",
+      "version": "1.1.48",
+      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-satori",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "satori",
+        "websocket",
+        "webhook"
+      ],
+      "lastUpdate": "2026-12-14T11:13:48.135Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Zhin.js Satori 聊天协议适配器（Plugin Runtime）。支持 WebSocket 正向客户端（connection: ws）与 Webhook 入站（connection: webhook，经 httpHostToken POST 路由）。\n> Satori 是聊天协议；图片渲染统一使用 @zhin.js/html-renderer（@pixel.js/shotium），与本",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/page": "^1.3.6",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/console-ui": "^1.3.1",
+        "@zhin.js/console-contract": "^1.5.2"
+      }
+    },
+    {
+      "name": "@zhin.js/adapter-qq",
+      "displayName": "qq",
+      "description": "QQ official bot adapter: private, group and guild channel messages over the WebSocket gateway.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "adapter",
+      "version": "1.1.47",
+      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-qq",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "qq",
+        "qq-official",
+        "tencent"
+      ],
+      "lastUpdate": "2026-12-14T11:13:48.383Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Zhin.js QQ 官方机器人适配器（Plugin Runtime），默认通过 WebSocket Gateway（qq-official-bot）收发消息（无需 host-router / host-http）。\n- WebSocket Gateway 入站（默认；无需公网 HTTPS / host）\n- 解析私聊 / 群 / 频道消息\n- 出站 send({ conversation, pa",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/page": "^1.3.6",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/console-ui": "^1.3.1",
+        "@zhin.js/middleware": "^1.1.28",
+        "@zhin.js/console-contract": "^1.5.2"
       }
     },
     {
@@ -1133,12 +1211,12 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.1.21",
+      "version": "1.1.25",
       "npm": "https://www.npmjs.com/package/@zhin.js/feature-kit",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-11-21T12:31:06.712Z",
+      "lastUpdate": "2026-12-14T11:11:43.122Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -1151,95 +1229,97 @@
       "peerDependencies": {}
     },
     {
-      "name": "@zhin.js/adapter-lark",
-      "displayName": "lark",
-      "description": "Lark / Feishu adapter: messaging over HTTP webhook or WebSocket long connection, with event decryption and token refresh.",
+      "name": "@zhin.js/adapter-wecom",
+      "displayName": "wecom",
+      "description": "WeCom adapter: HTTP webhook messaging with message encryption and automatic token refresh.",
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "adapter",
-      "version": "1.1.39",
-      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-lark",
+      "version": "1.1.47",
+      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-wecom",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [
         "zhin.js",
-        "lark",
-        "feishu",
-        "飞书"
+        "wecom",
+        "企业微信",
+        "wechat-work"
       ],
-      "lastUpdate": "2026-12-04T09:27:10.290Z",
+      "lastUpdate": "2026-12-14T11:13:39.483Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
       },
-      "readme": "Zhin.js 飞书 / Lark 适配器（Plugin Runtime），通过 Runtime Host HTTP Webhook 收发消息。\n- Webhook 事件接收（httpHostToken POST + 可选 verificationToken / encryptKey 签名）；配置 encryptKey 后自动解密 {\"encrypt\": ...} 事件体（AES-256-CBC）",
+      "readme": "Zhin.js 企业微信（WeCom）适配器（Plugin Runtime），通过 Runtime Host HTTP Webhook 收发消息。\n- Webhook 事件接收（httpHostToken GET 验签解密 + POST 消息）\n- AES-256-CBC 消息加解密与 SHA1 签名验证\n- Access Token 自动刷新\n- 约定式 defineAdapter / defi",
       "license": "MIT",
       "engines": {
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/adapter": "^1.6.2",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/host-http": "^1.8.2",
-        "@zhin.js/permission": "^1.3.2"
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/host-http": "^1.8.9",
+        "@zhin.js/console-ui": "^1.3.1",
+        "@zhin.js/permission": "^1.3.6"
       }
     },
     {
-      "name": "@zhin.js/adapter-dingtalk",
-      "displayName": "dingtalk",
-      "description": "DingTalk bot adapter: HTTP webhook messaging with signature verification and automatic access-token refresh.",
+      "name": "@zhin.js/adapter-email",
+      "displayName": "email",
+      "description": "Email adapter: sends over SMTP and polls IMAP, turning a mailbox into a chat channel.",
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "adapter",
-      "version": "1.1.39",
-      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-dingtalk",
+      "version": "1.1.46",
+      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-email",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [
         "zhin.js",
-        "dingtalk",
-        "钉钉",
-        "webhook"
+        "email",
+        "smtp",
+        "imap"
       ],
-      "lastUpdate": "2026-12-04T09:26:21.949Z",
+      "lastUpdate": "2026-12-14T11:12:07.815Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
       },
-      "readme": "Zhin.js 钉钉适配器（Plugin Runtime），通过 Runtime Host HTTP Webhook 收发消息。\n- Webhook 事件接收（httpHostToken POST + HMAC-SHA256 签名验证）\n- Access Token 自动刷新\n- Session Webhook 优先回复 / /robot/send 主动发送\n- canonical markdow",
+      "readme": "Zhin.js 邮件适配器（Plugin Runtime），通过 SMTP 发送和 IMAP 接收邮件，将邮箱作为聊天通道接入。\n- SMTP 邮件发送（基于 nodemailer）\n- IMAP 邮件接收（基于 imap + mailparser）\n- 定时轮询未读邮件\n- TLS/SSL 加密连接\n- 约定式 defineAdapter / definePlugin（无需 usePlugin）",
       "license": "MIT",
       "engines": {
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/adapter": "^1.6.2",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/host-http": "^1.8.2",
-        "@zhin.js/permission": "^1.3.2"
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "react-dom": "^19.0.0",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/console-ui": "^1.3.1"
       }
     },
     {
-      "name": "@zhin.js/tool",
-      "displayName": "tool",
-      "description": "Convention-based Agent Tool Feature for Zhin Plugin Runtime",
+      "name": "@zhin.js/prompt-section",
+      "displayName": "prompt-section",
+      "description": "Generation-owned Agent Prompt Section Feature for Zhin Plugin Runtime",
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.1.27",
-      "npm": "https://www.npmjs.com/package/@zhin.js/tool",
+      "version": "1.1.25",
+      "npm": "https://www.npmjs.com/package/@zhin.js/prompt-section",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-12-04T09:29:50.270Z",
+      "lastUpdate": "2026-12-14T11:12:18.792Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
       },
-      "readme": "Agent Tool Feature。它从命名目录的 index.ts 发现 defineAgentTool() definition，并投影为 owner-aware ToolIndex。\ntext\ntools/\n└── get-weather/\n    ├── index.ts\n    └── weather-client.ts\n公共 Tool 使用 tools/<name>/index.ts",
+      "readme": "Generation-owned Agent Prompt Section Feature。插件根目录的\nprompt-sections/<name>/index.ts 默认导出 defineAgentPromptSection(...)，并作为\nimmutable capability slot 进入当前 generation。\nPrompt Section 只贡献模型上下文，不授予 Tool、",
       "license": "MIT",
       "engines": {
         "node": ">=22.19.0"
@@ -1253,7 +1333,7 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "adapter",
-      "version": "1.1.40",
+      "version": "1.1.48",
       "npm": "https://www.npmjs.com/package/@zhin.js/adapter-discord",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
@@ -1263,7 +1343,7 @@
         "gateway",
         "websocket"
       ],
-      "lastUpdate": "2026-12-04T09:26:50.723Z",
+      "lastUpdate": "2026-12-14T11:14:02.417Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -1274,10 +1354,588 @@
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/adapter": "^1.6.2",
-        "@zhin.js/command": "^1.5.2"
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/console-ui": "^1.3.1"
+      }
+    },
+    {
+      "name": "@zhin.js/adapter-kook",
+      "displayName": "kook",
+      "description": "KOOK adapter: channel and direct messages over the WebSocket gateway by default, with an optional webhook mode.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "adapter",
+      "version": "1.1.47",
+      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-kook",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "kook",
+        "开黑啦",
+        "websocket",
+        "webhook"
+      ],
+      "lastUpdate": "2026-12-14T11:13:27.578Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Zhin.js KOOK（开黑啦）适配器（Plugin Runtime），默认通过 WebSocket Gateway（kook-client）收发消息；可选 Webhook 模式经 httpHostToken 接收平台 POST 推送。\n- WebSocket Gateway 入站（默认；无需公网 HTTPS / host）\n- Webhook 入站（connection: webhook + ",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/console-ui": "^1.3.1"
+      }
+    },
+    {
+      "name": "@zhin.js/adapter-lark",
+      "displayName": "lark",
+      "description": "Lark / Feishu adapter: messaging over HTTP webhook or WebSocket long connection, with event decryption and token refresh.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "adapter",
+      "version": "1.1.47",
+      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-lark",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "lark",
+        "feishu",
+        "飞书"
+      ],
+      "lastUpdate": "2026-12-14T11:12:49.756Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Zhin.js 飞书 / Lark 适配器（Plugin Runtime），通过 Runtime Host HTTP Webhook 收发消息。\n- Webhook 事件接收（httpHostToken POST + 可选 verificationToken / encryptKey 签名）；配置 encryptKey 后自动解密 {\"encrypt\": ...} 事件体（AES-256-CBC）",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/host-http": "^1.8.9",
+        "@zhin.js/console-ui": "^1.3.1",
+        "@zhin.js/permission": "^1.3.6"
+      }
+    },
+    {
+      "name": "@zhin.js/console-ui",
+      "displayName": "console-ui",
+      "description": "Zhin Console component library: shared React components, page shell and design tokens for the Console and plugin pages, with precompiled CSS (ADR 0063)",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "1.3.1",
+      "npm": "https://www.npmjs.com/package/@zhin.js/console-ui",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [],
+      "lastUpdate": "2026-12-12T12:58:41.000Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Zhin Console 与插件页面共用的组件库（ADR 0063）：基于 Radix 的 React 组件、页面外壳、刷新控件，以及一份设计令牌。样式随包发布、已经编译好，使用方不需要 Tailwind。\n1.3.0 起按「柔光卡片」规范绘制（ADR 0063 D34–D41）：黑白主色 + 浅色多彩内容，大圆角、无描边卡片、胶囊按钮，浅色和深色两套。已有组件的 API 不变。--backgro",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "react": ">=18",
+        "esbuild": ">=0.25",
+        "react-dom": ">=18",
+        "stylelint": ">=16",
+        "@playwright/test": ">=1.50"
+      }
+    },
+    {
+      "name": "@zhin.js/agent-feature",
+      "displayName": "agent-feature",
+      "description": "Convention-based Markdown Agent Feature for Zhin Plugin Runtime",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "1.1.26",
+      "npm": "https://www.npmjs.com/package/@zhin.js/agent-feature",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [],
+      "lastUpdate": "2026-12-14T11:12:10.362Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "目录化子 Agent Feature。主 Agent 使用插件根目录的标准 AGENTS.md；命名子 Agent 使用 agents/<name>/ 自包含模块。运行时只识别 agent.json，不扫描单文件 .agent.md、agent.ts 或 instructions.md。\ntext\nmy-plugin/\n├── AGENTS.md\n└── agents/\n    └── backe",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {}
+    },
+    {
+      "name": "@zhin.js/adapter-dingtalk",
+      "displayName": "dingtalk",
+      "description": "DingTalk bot adapter: HTTP webhook messaging with signature verification and automatic access-token refresh.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "adapter",
+      "version": "1.1.47",
+      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-dingtalk",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "dingtalk",
+        "钉钉",
+        "webhook"
+      ],
+      "lastUpdate": "2026-12-14T11:12:56.398Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Zhin.js 钉钉适配器（Plugin Runtime），通过 Runtime Host HTTP Webhook 收发消息。\n- Webhook 事件接收（httpHostToken POST + HMAC-SHA256 签名验证）\n- Access Token 自动刷新\n- Session Webhook 优先回复 / /robot/send 主动发送\n- canonical markdow",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/host-http": "^1.8.9",
+        "@zhin.js/console-ui": "^1.3.1",
+        "@zhin.js/permission": "^1.3.6"
+      }
+    },
+    {
+      "name": "@zhin.js/adapter-slack",
+      "displayName": "slack",
+      "description": "Slack adapter: Socket Mode by default or the HTTP Events API, with Block Kit messages.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "adapter",
+      "version": "1.1.47",
+      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-slack",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "slack",
+        "socket-mode",
+        "events-api"
+      ],
+      "lastUpdate": "2026-12-14T11:13:37.069Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Zhin.js Slack 适配器（Plugin Runtime），优先 Socket Mode，也可经 Runtime Host HTTP Events API 收发消息。\n- Socket Mode（默认）：WebSocket 长连接，无需公网 URL\n- HTTP Events API：httpHostToken POST（签名验证），非 legacy host-router/Koa\n- 入",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "react-dom": "^19.0.0",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/host-http": "^1.8.9",
+        "@zhin.js/console-ui": "^1.3.1",
+        "@zhin.js/permission": "^1.3.6"
+      }
+    },
+    {
+      "name": "@zhin.js/adapter-telegram",
+      "displayName": "telegram",
+      "description": "Telegram Bot API adapter: private and group messages via long-polling getUpdates, no public URL needed.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "adapter",
+      "version": "1.1.47",
+      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-telegram",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "telegram",
+        "bot-api",
+        "long-polling"
+      ],
+      "lastUpdate": "2026-12-14T11:14:32.328Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Zhin.js Telegram Bot API 适配器（Plugin Runtime），默认通过 长轮询 getUpdates 收发消息（无需 host）。\n- 长轮询 getUpdates 入站（默认；无需公网 IP / host-http）\n- 解析 text / image / video / audio / voice / document / sticker / location / ",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "react-dom": "^19.0.0",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/console-ui": "^1.3.1",
+        "@zhin.js/permission": "^1.3.6"
+      }
+    },
+    {
+      "name": "@zhin.js/adapter-wechat-mp",
+      "displayName": "wechat-mp",
+      "description": "WeChat Official Account adapter: HTTP webhook messaging with signature checks and optional AES encryption.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "adapter",
+      "version": "1.1.47",
+      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-wechat-mp",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "wechat",
+        "微信",
+        "official-account"
+      ],
+      "lastUpdate": "2026-12-14T11:16:06.866Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Zhin.js 微信公众号适配器（Plugin Runtime），通过 Runtime Host HTTP Webhook 收发消息。\n- Webhook 事件接收（httpHostToken GET 验签 + POST 消息）\n- 签名验证与可选 AES 加解密\n- Access Token 自动刷新\n- XML 消息解析\n- 约定式 defineAdapter / definePlugin（无",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/page": "^1.3.6",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/host-http": "^1.8.9",
+        "@zhin.js/console-ui": "^1.3.1",
+        "@zhin.js/console-contract": "^1.5.2"
+      }
+    },
+    {
+      "name": "@zhin.js/adapter-github",
+      "displayName": "github",
+      "description": "GitHub adapter: Issue and PR comment threads as chat channels, GitHub App auth and webhook events.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "adapter",
+      "version": "1.1.47",
+      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-github",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "github",
+        "issues",
+        "pull-requests",
+        "webhook"
+      ],
+      "lastUpdate": "2026-12-14T11:16:06.367Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "GitHub Plugin Runtime 适配器 — Issue/PR 评论区即聊天通道，GitHub App 认证，Webhook 入站经 httpHostToken。\n- 聊天通道：Issue/PR 评论区映射为群聊，支持收发消息\n- Webhook 入站：HMAC-SHA256 验签 → endpointSpec.events\n- 出站：send({ conversation, paylo",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/page": "^1.3.6",
+        "@zhin.js/agent": "^1.11.7",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/host-http": "^1.8.9",
+        "@zhin.js/console-ui": "^1.3.1",
+        "@zhin.js/prompt-section": "^1.1.25",
+        "@zhin.js/console-contract": "^1.5.2"
+      }
+    },
+    {
+      "name": "@zhin.js/tool",
+      "displayName": "tool",
+      "description": "Convention-based Agent Tool Feature for Zhin Plugin Runtime",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "1.1.31",
+      "npm": "https://www.npmjs.com/package/@zhin.js/tool",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [],
+      "lastUpdate": "2026-12-14T11:13:23.800Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Agent Tool Feature。它从命名目录的 index.ts 发现 defineAgentTool() definition，并投影为 owner-aware ToolIndex。\ntext\ntools/\n└── get-weather/\n    ├── index.ts\n    └── weather-client.ts\n公共 Tool 使用 tools/<name>/index.ts",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {}
+    },
+    {
+      "name": "@zhin.js/adapter-napcat",
+      "displayName": "napcat",
+      "description": "NapCatQQ adapter: OneBot 11 plus NapCat extension APIs over forward / reverse WebSocket or HTTP.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "adapter",
+      "version": "1.1.47",
+      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-napcat",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "napcat",
+        "onebot11",
+        "qq"
+      ],
+      "lastUpdate": "2026-12-14T11:13:07.664Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Zhin.js NapCatQQ 适配器（Plugin Runtime，OneBot 11 + NapCat 扩展）。默认 正向 WebSocket 客户端（connection: ws）；亦支持 反向 WS 与 HTTP POST 上报（经 httpHostToken）。\n账号由 NapcatAdapter 管理。Endpoint 直接继承实际 NapcatClient，保留原生方法与事件；框架",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "react-dom": "^19.0.0",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/console-ui": "^1.3.1"
+      }
+    },
+    {
+      "name": "@zhin.js/adapter-onebot12",
+      "displayName": "onebot12",
+      "description": "OneBot 12 adapter: forward WebSocket client, plus HTTP webhook and reverse WS.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "adapter",
+      "version": "1.1.47",
+      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-onebot12",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "onebot",
+        "onebot12",
+        "websocket"
+      ],
+      "lastUpdate": "2026-12-14T11:13:35.070Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Zhin.js OneBot 12 适配器（Plugin Runtime）。默认 正向 WebSocket 客户端（connection: ws）；亦支持 HTTP Webhook 与 反向 WS（经 httpHostToken 注册路由）。\n账号由 Onebot12Adapter 管理。Endpoint 直接继承实际 OneBotV12Client，保留原生方法与事件；框架生命周期、规范入站与发",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "react-dom": "^19.0.0",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/console-ui": "^1.3.1"
+      }
+    },
+    {
+      "name": "@zhin.js/adapter-icqq",
+      "displayName": "icqq",
+      "description": "ICQQ adapter: in-process @icqqjs/icqq client for QQ groups, private chats, temporary sessions and guild channels.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "adapter",
+      "version": "1.2.15",
+      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-icqq",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "icqq",
+        "qq",
+        "tencent"
+      ],
+      "lastUpdate": "2026-12-14T11:16:14.763Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "ICQQ Plugin Runtime 适配器 — 进程内直接使用 @icqqjs/icqq Client\n- 群聊 / 私聊 / 群临时会话 / QQ 频道消息\n- 入站：ICQQ Client 原始事件经 endpoint[endpointSpec].events 唯一入口上送；文本与图片 / 语音 / 视频 / 文件统一归一为 canonical Segment + MediaRef\n- 出",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "@icqqjs/icqq": "^1.12.2",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/agent": "^1.11.7",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/console-ui": "^1.3.1",
+        "@zhin.js/prompt-section": "^1.1.25"
+      }
+    },
+    {
+      "name": "@zhin.js/plugin-calendar",
+      "displayName": "plugin-calendar",
+      "description": "CalDAV, Google Calendar and Outlook event lookup and creation for the Agent, with authorization done in chat.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "0.1.37",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-calendar",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "calendar",
+        "caldav",
+        "google-calendar",
+        "outlook"
+      ],
+      "lastUpdate": "2026-12-14T11:17:11.022Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "为 Zhin Agent 提供日历查询与创建：CalDAV（iCloud / Fastmail / Nextcloud），以及 Google Calendar / Microsoft Outlook（Graph）。\nGoogle / Outlook 的授权在聊天里完成：master 发送 calendar auth google，点开机器人回复的链接登录，refreshtoken 会保存到插件数据",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "@zhin.js/page": "^1.3.6",
+        "@zhin.js/tool": "^1.1.31",
+        "@zhin.js/skill": "^1.1.26",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/console-ui": "^1.3.1"
+      }
+    },
+    {
+      "name": "@zhin.js/adapter-milky",
+      "displayName": "milky",
+      "description": "Milky protocol adapter: forward WebSocket by default, plus webhook, reverse WS and SSE, for Milky-compatible QQ implementations.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "adapter",
+      "version": "1.1.47",
+      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-milky",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "milky",
+        "qq",
+        "websocket"
+      ],
+      "lastUpdate": "2026-12-14T11:13:32.337Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Zhin.js Milky 协议适配器（Plugin Runtime）。默认 正向 WebSocket 客户端（connection: ws）；亦支持 Webhook、反向 WS（经 httpHostToken）与 SSE（HTTP GET /event，fetch 解析 text/event-stream）。\n账号由 MilkyAdapter 管理。Endpoint 直接继承实际 MilkyV1",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/page": "^1.3.6",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/console-ui": "^1.3.1",
+        "@zhin.js/console-contract": "^1.5.2"
+      }
+    },
+    {
+      "name": "@zhin.js/adapter-line",
+      "displayName": "line",
+      "description": "LINE adapter: private, group and room messages through the Messaging API webhook.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "adapter",
+      "version": "1.1.47",
+      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-line",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "line",
+        "messaging-api",
+        "webhook"
+      ],
+      "lastUpdate": "2026-12-14T11:12:59.453Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Zhin.js LINE Messaging API 适配器（Plugin Runtime），通过 Runtime Host HTTP Webhook 收发消息。\n- Webhook 事件接收（httpHostToken POST + HMAC-SHA256 签名验证）\n- 解析 text / image / video / audio / file / location / sticker\n- ",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "react-dom": "^19.0.0",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/host-http": "^1.8.9",
+        "@zhin.js/console-ui": "^1.3.1"
       }
     },
     {
@@ -1305,616 +1963,18 @@
       "peerDependencies": {}
     },
     {
-      "name": "@zhin.js/adapter-email",
-      "displayName": "email",
-      "description": "Email adapter: sends over SMTP and polls IMAP, turning a mailbox into a chat channel.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "adapter",
-      "version": "1.1.39",
-      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-email",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "email",
-        "smtp",
-        "imap"
-      ],
-      "lastUpdate": "2026-12-04T09:29:17.633Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Zhin.js 邮件适配器（Plugin Runtime），通过 SMTP 发送和 IMAP 接收邮件，将邮箱作为聊天通道接入。\n- SMTP 邮件发送（基于 nodemailer）\n- IMAP 邮件接收（基于 imap + mailparser）\n- 定时轮询未读邮件\n- TLS/SSL 加密连接\n- 约定式 defineAdapter / definePlugin（无需 usePlugin）",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/adapter": "^1.6.2"
-      }
-    },
-    {
-      "name": "@zhin.js/prompt-section",
-      "displayName": "prompt-section",
-      "description": "Generation-owned Agent Prompt Section Feature for Zhin Plugin Runtime",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.1.21",
-      "npm": "https://www.npmjs.com/package/@zhin.js/prompt-section",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [],
-      "lastUpdate": "2026-11-21T12:31:11.781Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Generation-owned Agent Prompt Section Feature。插件根目录的\nprompt-sections/<name>/index.ts 默认导出 defineAgentPromptSection(...)，并作为\nimmutable capability slot 进入当前 generation。\nPrompt Section 只贡献模型上下文，不授予 Tool、",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {}
-    },
-    {
-      "name": "@zhin.js/adapter-napcat",
-      "displayName": "napcat",
-      "description": "NapCatQQ adapter: OneBot 11 plus NapCat extension APIs over forward / reverse WebSocket or HTTP.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "adapter",
-      "version": "1.1.39",
-      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-napcat",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "napcat",
-        "onebot11",
-        "qq"
-      ],
-      "lastUpdate": "2026-12-04T09:27:39.113Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Zhin.js NapCatQQ 适配器（Plugin Runtime，OneBot 11 + NapCat 扩展）。默认 正向 WebSocket 客户端（connection: ws）；亦支持 反向 WS 与 HTTP POST 上报（经 httpHostToken）。\n账号由 NapcatAdapter 管理。Endpoint 直接继承实际 NapcatClient，保留原生方法与事件；框架",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/adapter": "^1.6.2",
-        "@zhin.js/command": "^1.5.2"
-      }
-    },
-    {
-      "name": "@zhin.js/adapter-line",
-      "displayName": "line",
-      "description": "LINE adapter: private, group and room messages through the Messaging API webhook.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "adapter",
-      "version": "1.1.39",
-      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-line",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "line",
-        "messaging-api",
-        "webhook"
-      ],
-      "lastUpdate": "2026-12-04T09:27:34.673Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Zhin.js LINE Messaging API 适配器（Plugin Runtime），通过 Runtime Host HTTP Webhook 收发消息。\n- Webhook 事件接收（httpHostToken POST + HMAC-SHA256 签名验证）\n- 解析 text / image / video / audio / file / location / sticker\n- ",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/adapter": "^1.6.2",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/host-http": "^1.8.2"
-      }
-    },
-    {
-      "name": "@zhin.js/adapter-satori",
-      "displayName": "satori",
-      "description": "Satori protocol adapter: forward WebSocket client and webhook ingress for Satori-compatible implementations.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "adapter",
-      "version": "1.1.40",
-      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-satori",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "satori",
-        "websocket",
-        "webhook"
-      ],
-      "lastUpdate": "2026-12-04T09:26:51.747Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Zhin.js Satori 聊天协议适配器（Plugin Runtime）。支持 WebSocket 正向客户端（connection: ws）与 Webhook 入站（connection: webhook，经 httpHostToken POST 路由）。\n> Satori 是聊天协议；图片渲染统一使用 @zhin.js/html-renderer（@pixel.js/shotium），与本",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/adapter": "^1.6.2",
-        "@zhin.js/command": "^1.5.2"
-      }
-    },
-    {
-      "name": "@zhin.js/adapter-wechat-mp",
-      "displayName": "wechat-mp",
-      "description": "WeChat Official Account adapter: HTTP webhook messaging with signature checks and optional AES encryption.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "adapter",
-      "version": "1.1.39",
-      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-wechat-mp",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "wechat",
-        "微信",
-        "official-account"
-      ],
-      "lastUpdate": "2026-12-04T09:27:53.312Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Zhin.js 微信公众号适配器（Plugin Runtime），通过 Runtime Host HTTP Webhook 收发消息。\n- Webhook 事件接收（httpHostToken GET 验签 + POST 消息）\n- 签名验证与可选 AES 加解密\n- Access Token 自动刷新\n- XML 消息解析\n- 约定式 defineAdapter / definePlugin（无",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/adapter": "^1.6.2",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/host-http": "^1.8.2"
-      }
-    },
-    {
-      "name": "@zhin.js/adapter-milky",
-      "displayName": "milky",
-      "description": "Milky protocol adapter: forward WebSocket by default, plus webhook, reverse WS and SSE, for Milky-compatible QQ implementations.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "adapter",
-      "version": "1.1.39",
-      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-milky",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "milky",
-        "qq",
-        "websocket"
-      ],
-      "lastUpdate": "2026-12-04T09:27:34.841Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Zhin.js Milky 协议适配器（Plugin Runtime）。默认 正向 WebSocket 客户端（connection: ws）；亦支持 Webhook、反向 WS（经 httpHostToken）与 SSE（HTTP GET /event，fetch 解析 text/event-stream）。\n账号由 MilkyAdapter 管理。Endpoint 直接继承实际 MilkyV1",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/adapter": "^1.6.2",
-        "@zhin.js/command": "^1.5.2"
-      }
-    },
-    {
-      "name": "@zhin.js/adapter-telegram",
-      "displayName": "telegram",
-      "description": "Telegram Bot API adapter: private and group messages via long-polling getUpdates, no public URL needed.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "adapter",
-      "version": "1.1.39",
-      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-telegram",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "telegram",
-        "bot-api",
-        "long-polling"
-      ],
-      "lastUpdate": "2026-12-04T09:27:22.024Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Zhin.js Telegram Bot API 适配器（Plugin Runtime），默认通过 长轮询 getUpdates 收发消息（无需 host）。\n- 长轮询 getUpdates 入站（默认；无需公网 IP / host-http）\n- 解析 text / image / video / audio / voice / document / sticker / location / ",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/adapter": "^1.6.2",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/permission": "^1.3.2"
-      }
-    },
-    {
-      "name": "@zhin.js/plugin-qrcode",
-      "displayName": "plugin-qrcode",
-      "description": "Generate QR images or decode a QR code from an image.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.1.38",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-qrcode",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "qrcode",
-        "qr",
-        "二维码"
-      ],
-      "lastUpdate": "2026-12-04T09:30:53.385Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Zhin.js plugin for qrcode functionality.\nbash\npnpm exec zhin install @zhin.js/plugin-qrcode\nRun the installation command from your application directory. It installs the package and mounts the qrcode ",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/page": "^1.3.1",
-        "@zhin.js/command": "^1.5.2"
-      }
-    },
-    {
-      "name": "@zhin.js/adapter-slack",
-      "displayName": "slack",
-      "description": "Slack adapter: Socket Mode by default or the HTTP Events API, with Block Kit messages.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "adapter",
-      "version": "1.1.39",
-      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-slack",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "slack",
-        "socket-mode",
-        "events-api"
-      ],
-      "lastUpdate": "2026-12-04T09:28:16.372Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Zhin.js Slack 适配器（Plugin Runtime），优先 Socket Mode，也可经 Runtime Host HTTP Events API 收发消息。\n- Socket Mode（默认）：WebSocket 长连接，无需公网 URL\n- HTTP Events API：httpHostToken POST（签名验证），非 legacy host-router/Koa\n- 入",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/adapter": "^1.6.2",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/host-http": "^1.8.2",
-        "@zhin.js/permission": "^1.3.2"
-      }
-    },
-    {
-      "name": "@zhin.js/console-ui",
-      "displayName": "console-ui",
-      "description": "Zhin Console component library: shared React components, page shell and design tokens for the Console and plugin pages, with precompiled CSS (ADR 0063)",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.3.0",
-      "npm": "https://www.npmjs.com/package/@zhin.js/console-ui",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [],
-      "lastUpdate": "2026-12-04T09:29:43.061Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Zhin Console 与插件页面共用的组件库（ADR 0063）：基于 Radix 的 React 组件、页面外壳、刷新控件，以及一份设计令牌。样式随包发布、已经编译好，使用方不需要 Tailwind。\n1.3.0 起按「柔光卡片」规范绘制（ADR 0063 D34–D41）：黑白主色 + 浅色多彩内容，大圆角、无描边卡片、胶囊按钮，浅色和深色两套。已有组件的 API 不变。--backgro",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "react": ">=18",
-        "esbuild": ">=0.25",
-        "react-dom": ">=18",
-        "stylelint": ">=16",
-        "@playwright/test": ">=1.50"
-      }
-    },
-    {
-      "name": "@zhin.js/adapter-qq",
-      "displayName": "qq",
-      "description": "QQ official bot adapter: private, group and guild channel messages over the WebSocket gateway.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "adapter",
-      "version": "1.1.39",
-      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-qq",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "qq",
-        "qq-official",
-        "tencent"
-      ],
-      "lastUpdate": "2026-12-04T09:28:43.170Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Zhin.js QQ 官方机器人适配器（Plugin Runtime），默认通过 WebSocket Gateway（qq-official-bot）收发消息（无需 host-router / host-http）。\n- WebSocket Gateway 入站（默认；无需公网 HTTPS / host）\n- 解析私聊 / 群 / 频道消息\n- 出站 send({ conversation, pa",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/adapter": "^1.6.2",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/middleware": "^1.1.24"
-      }
-    },
-    {
-      "name": "@zhin.js/adapter-onebot12",
-      "displayName": "onebot12",
-      "description": "OneBot 12 adapter: forward WebSocket client, plus HTTP webhook and reverse WS.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "adapter",
-      "version": "1.1.39",
-      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-onebot12",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "onebot",
-        "onebot12",
-        "websocket"
-      ],
-      "lastUpdate": "2026-12-04T09:26:52.085Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Zhin.js OneBot 12 适配器（Plugin Runtime）。默认 正向 WebSocket 客户端（connection: ws）；亦支持 HTTP Webhook 与 反向 WS（经 httpHostToken 注册路由）。\n账号由 Onebot12Adapter 管理。Endpoint 直接继承实际 OneBotV12Client，保留原生方法与事件；框架生命周期、规范入站与发",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/adapter": "^1.6.2",
-        "@zhin.js/command": "^1.5.2"
-      }
-    },
-    {
-      "name": "@zhin.js/adapter-wecom",
-      "displayName": "wecom",
-      "description": "WeCom adapter: HTTP webhook messaging with message encryption and automatic token refresh.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "adapter",
-      "version": "1.1.39",
-      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-wecom",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "wecom",
-        "企业微信",
-        "wechat-work"
-      ],
-      "lastUpdate": "2026-12-04T09:28:34.369Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Zhin.js 企业微信（WeCom）适配器（Plugin Runtime），通过 Runtime Host HTTP Webhook 收发消息。\n- Webhook 事件接收（httpHostToken GET 验签解密 + POST 消息）\n- AES-256-CBC 消息加解密与 SHA1 签名验证\n- Access Token 自动刷新\n- 约定式 defineAdapter / defi",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/adapter": "^1.6.2",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/host-http": "^1.8.2",
-        "@zhin.js/permission": "^1.3.2"
-      }
-    },
-    {
-      "name": "@zhin.js/adapter-icqq",
-      "displayName": "icqq",
-      "description": "ICQQ adapter: in-process @icqqjs/icqq client for QQ groups, private chats, temporary sessions and guild channels.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "adapter",
-      "version": "1.2.8",
-      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-icqq",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "icqq",
-        "qq",
-        "tencent"
-      ],
-      "lastUpdate": "2026-12-04T09:27:53.467Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "ICQQ Plugin Runtime 适配器 — 进程内直接使用 @icqqjs/icqq Client\n- 群聊 / 私聊 / 群临时会话 / QQ 频道消息\n- 入站：ICQQ Client 原始事件经 endpoint[endpointSpec].events 唯一入口上送；文本与图片 / 语音 / 视频 / 文件统一归一为 canonical Segment + MediaRef\n- 出",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@icqqjs/icqq": "^1.12.2",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/agent": "^1.11.1",
-        "@zhin.js/adapter": "^1.6.2",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/prompt-section": "^1.1.21"
-      }
-    },
-    {
-      "name": "@zhin.js/agent-feature",
-      "displayName": "agent-feature",
-      "description": "Convention-based Markdown Agent Feature for Zhin Plugin Runtime",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.1.22",
-      "npm": "https://www.npmjs.com/package/@zhin.js/agent-feature",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [],
-      "lastUpdate": "2026-11-21T12:31:52.940Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "目录化子 Agent Feature。主 Agent 使用插件根目录的标准 AGENTS.md；命名子 Agent 使用 agents/<name>/ 自包含模块。运行时只识别 agent.json，不扫描单文件 .agent.md、agent.ts 或 instructions.md。\ntext\nmy-plugin/\n├── AGENTS.md\n└── agents/\n    └── backe",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {}
-    },
-    {
-      "name": "@zhin.js/plugin-calendar",
-      "displayName": "plugin-calendar",
-      "description": "CalDAV, Google Calendar and Outlook event lookup and creation for the Agent, with authorization done in chat.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "0.1.29",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-calendar",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "calendar",
-        "caldav",
-        "google-calendar",
-        "outlook"
-      ],
-      "lastUpdate": "2026-12-04T09:28:31.371Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "为 Zhin Agent 提供日历查询与创建：CalDAV（iCloud / Fastmail / Nextcloud），以及 Google Calendar / Microsoft Outlook（Graph）。\nGoogle / Outlook 的授权在聊天里完成：master 发送 calendar auth google，点开机器人回复的链接登录，refreshtoken 会保存到插件数据",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/page": "^1.3.1",
-        "@zhin.js/tool": "^1.1.27",
-        "@zhin.js/skill": "^1.1.22",
-        "@zhin.js/command": "^1.5.2"
-      }
-    },
-    {
-      "name": "@zhin.js/plugin-rps",
-      "displayName": "plugin-rps",
-      "description": "Rock paper scissors, best of three, with game-hub buttons or text commands.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.1.38",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-rps",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "rock-paper-scissors",
-        "rps",
-        "猜拳"
-      ],
-      "lastUpdate": "2026-12-04T09:28:21.192Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "石头剪刀布猜拳插件，三局两胜；支持游戏大厅按钮与文本命令。\nyaml\nconfigVersion: 2\nplugins:\n  rps: \"@zhin.js/plugin-rps\"\ndatabase:\n  dialect: sqlite\n  filename: ./data/zhin.db\n| 命令 | 说明 |\n|------|------|\n| /猜拳 | 帮助与频道状态 |\n| /猜拳 开始 ",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/middleware": "^1.1.24"
-      }
-    },
-    {
       "name": "@zhin.js/console-protocol",
       "displayName": "console-protocol",
       "description": "Canonical Zhin Console RPC names, payload contracts, and scope policy",
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.10.1",
+      "version": "1.10.5",
       "npm": "https://www.npmjs.com/package/@zhin.js/console-protocol",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-12-04T09:25:41.519Z",
+      "lastUpdate": "2026-12-14T11:12:33.508Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -1927,107 +1987,134 @@
       "peerDependencies": {}
     },
     {
-      "name": "@zhin.js/adapter-github",
-      "displayName": "github",
-      "description": "GitHub adapter: Issue and PR comment threads as chat channels, GitHub App auth and webhook events.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "adapter",
-      "version": "1.1.39",
-      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-github",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "github",
-        "issues",
-        "pull-requests",
-        "webhook"
-      ],
-      "lastUpdate": "2026-12-04T09:26:23.233Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "GitHub Plugin Runtime 适配器 — Issue/PR 评论区即聊天通道，GitHub App 认证，Webhook 入站经 httpHostToken。\n- 聊天通道：Issue/PR 评论区映射为群聊，支持收发消息\n- Webhook 入站：HMAC-SHA256 验签 → endpointSpec.events\n- 出站：send({ conversation, paylo",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/agent": "^1.11.1",
-        "@zhin.js/adapter": "^1.6.2",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/host-http": "^1.8.2",
-        "@zhin.js/prompt-section": "^1.1.21"
-      }
-    },
-    {
-      "name": "@zhin.js/plugin-blackjack",
-      "displayName": "plugin-blackjack",
-      "description": "Blackjack with hit / stand buttons, integrated with the game hub and its stats.",
+      "name": "@zhin.js/plugin-group-suite",
+      "displayName": "plugin-group-suite",
+      "description": "Check-in points, message stats, group Q&A, a persistent phrase bank and member welcomes.",
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.1.38",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-blackjack",
+      "version": "1.1.44",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-group-suite",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [
         "zhin.js",
-        "blackjack",
-        "card-game",
-        "21点"
+        "group",
+        "check-in",
+        "statistics",
+        "welcome"
       ],
-      "lastUpdate": "2026-12-04T09:28:03.729Z",
+      "lastUpdate": "2026-12-14T11:15:23.191Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
       },
-      "readme": "QQ 群友好的 21 点（Blackjack） 插件：要牌 / 停牌按钮，支持游戏大厅与 /战绩 统计。\n- /21点 开始、/二十一点 开始、/玩二十一点 开始 — 新局（/ 为适配器配置的指令前缀，未配置时不带）\n- 21点 要牌 / 21点 停牌 — 对局中要牌 / 停牌（也可点按钮）\n- 短口令 21点、二十一点 只认整句口令或口令加已知动作：二十一点 开会 是普通聊天，不会开游戏\n- /",
+      "readme": "Plugin Runtime 群运营套件，提供签到积分、消息统计、群问答、持久词库与群成员欢迎。\n能力按统一的 commands、middlewares、handlers、schedules 和 skills 目录发现。\nbash\npnpm exec zhin install @zhin.js/plugin-group-suite\n安装会将实例声明写入主配置 plugins 映射。手工声明：\nya",
       "license": "MIT",
       "engines": {
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/middleware": "^1.1.24"
+        "zhin.js": "^1.11.8",
+        "@zhin.js/page": "^1.3.6",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/handler": "^1.1.27",
+        "@zhin.js/middleware": "^1.1.28",
+        "@zhin.js/schedule-feature": "^1.1.25"
       }
     },
     {
-      "name": "@zhin.js/plugin-link-poster",
-      "displayName": "plugin-link-poster",
-      "description": "Detects Bilibili, GitHub, Douyin and Xiaohongshu links and renders preview cards.",
+      "name": "@zhin.js/plugin-qrcode",
+      "displayName": "plugin-qrcode",
+      "description": "Generate QR images or decode a QR code from an image.",
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.1.38",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-link-poster",
+      "version": "1.1.44",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-qrcode",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [
         "zhin.js",
-        "link-preview",
-        "bilibili",
-        "github",
-        "xiaohongshu"
+        "qrcode",
+        "qr",
+        "二维码"
       ],
-      "lastUpdate": "2026-12-04T09:28:45.918Z",
+      "lastUpdate": "2026-12-14T11:15:01.832Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
       },
-      "readme": "Zhin.js plugin for link-poster functionality.\nbash\npnpm exec zhin install @zhin.js/plugin-link-poster\nRun the installation command from your application directory. It installs the package and mounts t",
+      "readme": "Zhin.js plugin for qrcode functionality.\nbash\npnpm exec zhin install @zhin.js/plugin-qrcode\nRun the installation command from your application directory. It installs the package and mounts the qrcode ",
       "license": "MIT",
       "engines": {
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/middleware": "^1.1.24"
+        "zhin.js": "^1.11.8",
+        "@zhin.js/page": "^1.3.6",
+        "@zhin.js/command": "^1.5.6"
+      }
+    },
+    {
+      "name": "@zhin.js/testing",
+      "displayName": "testing",
+      "description": "Real Plugin Runtime integration fixtures with synthetic IM endpoints",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "1.0.14",
+      "npm": "https://www.npmjs.com/package/@zhin.js/testing",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [],
+      "lastUpdate": "2026-12-11T02:57:14.593Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "The kit has two layers: typed fakes for fast unit tests (no as never, below), and\nPluginTestKit for integration tests through the real Plugin Runtime (the rest of this file).\nsh\npnpm add -D @zhin.js/t",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "zhin.js": "^1.11.2",
+        "@zhin.js/tool": "^1.1.28",
+        "@zhin.js/runtime": "^1.8.1"
+      }
+    },
+    {
+      "name": "@zhin.js/plugin-idiom-chain",
+      "displayName": "plugin-idiom-chain",
+      "description": "Chinese four-character idiom chaining with same-sound or same-character rules and a built-in dictionary.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "1.1.44",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-idiom-chain",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "idiom",
+        "word-chain",
+        "成语接龙"
+      ],
+      "lastUpdate": "2026-12-14T11:19:35.822Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "成语接龙插件：支持同音 / 同字接龙，内置词库。\nyaml\nconfigVersion: 2\nplugins:\n  idiom-chain: \"@zhin.js/plugin-idiom-chain\"\ndatabase:\n  dialect: sqlite\n  filename: ./data/zhin.db\n| 命令 | 说明 |\n|------|------|\n| /接龙 | 帮助与频道状态 ",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "zhin.js": "^1.11.8",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/middleware": "^1.1.28"
       }
     },
     {
@@ -2037,12 +2124,12 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "adapter",
-      "version": "0.0.18",
+      "version": "0.0.24",
       "npm": "https://www.npmjs.com/package/@zhin.js/adapter-onebot-events",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [],
-      "lastUpdate": "2026-12-04T09:25:48.410Z",
+      "lastUpdate": "2026-12-14T11:11:41.271Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -2055,71 +2142,36 @@
       "peerDependencies": {}
     },
     {
-      "name": "@zhin.js/service-typesafe",
-      "displayName": "service-typesafe",
-      "description": "Connects TypeSafe Choice and Score decision models to the inference runtime.",
+      "name": "@zhin.js/plugin-rps",
+      "displayName": "plugin-rps",
+      "description": "Rock paper scissors, best of three, with game-hub buttons or text commands.",
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.0.31",
-      "npm": "https://www.npmjs.com/package/@zhin.js/service-typesafe",
+      "version": "1.1.44",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-rps",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [
         "zhin.js",
-        "typesafe",
-        "decision-model",
-        "inference"
+        "rock-paper-scissors",
+        "rps",
+        "猜拳"
       ],
-      "lastUpdate": "2026-12-04T09:27:52.235Z",
+      "lastUpdate": "2026-12-14T11:15:39.591Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
       },
-      "readme": "Publishes the real TypeSafe Choice, Score and Noul protocol for Zhin's operation-bound inference runtime. It does not turn chat JSON into a decision model.\nsh\npnpm add @zhin.js/service-typesafe\nRegist",
+      "readme": "石头剪刀布猜拳插件，三局两胜；支持游戏大厅按钮与文本命令。\nyaml\nconfigVersion: 2\nplugins:\n  rps: \"@zhin.js/plugin-rps\"\ndatabase:\n  dialect: sqlite\n  filename: ./data/zhin.db\n| 命令 | 说明 |\n|------|------|\n| /猜拳 | 帮助与频道状态 |\n| /猜拳 开始 ",
       "license": "MIT",
       "engines": {
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1"
-      }
-    },
-    {
-      "name": "@zhin.js/plugin-group-suite",
-      "displayName": "plugin-group-suite",
-      "description": "Check-in points, message stats, group Q&A, a persistent phrase bank and member welcomes.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.1.38",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-group-suite",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "group",
-        "check-in",
-        "statistics",
-        "welcome"
-      ],
-      "lastUpdate": "2026-12-04T09:28:45.667Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Plugin Runtime 群运营套件，提供签到积分、消息统计、群问答、持久词库与群成员欢迎。\n能力按统一的 commands、middlewares、handlers、schedules 和 skills 目录发现。\nbash\npnpm exec zhin install @zhin.js/plugin-group-suite\n安装会将实例声明写入主配置 plugins 映射。手工声明：\nya",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/page": "^1.3.1",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/handler": "^1.1.23",
-        "@zhin.js/middleware": "^1.1.24",
-        "@zhin.js/schedule-feature": "^1.1.21"
+        "zhin.js": "^1.11.8",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/middleware": "^1.1.28"
       }
     },
     {
@@ -2129,7 +2181,7 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "adapter",
-      "version": "1.2.2",
+      "version": "1.2.9",
       "npm": "https://www.npmjs.com/package/@zhin.js/adapter-weixin-ilink",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
@@ -2140,7 +2192,7 @@
         "ilink",
         "clawbot"
       ],
-      "lastUpdate": "2026-12-04T09:27:31.341Z",
+      "lastUpdate": "2026-12-14T11:15:13.770Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -2151,430 +2203,14 @@
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/adapter": "^1.6.2",
-        "@zhin.js/command": "^1.5.2"
-      }
-    },
-    {
-      "name": "@zhin.js/plugin-code-runner",
-      "displayName": "plugin-code-runner",
-      "description": "Runs JavaScript, Python and other snippets in a sandbox with a timeout.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.2.6",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-code-runner",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "code-runner",
-        "sandbox",
-        "javascript",
-        "python"
-      ],
-      "lastUpdate": "2026-12-04T09:28:08.474Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Zhin.js plugin for code-runner functionality.\nbash\npnpm exec zhin install @zhin.js/plugin-code-runner\nRun the installation command from your application directory. It installs the package and mounts t",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/command": "^1.5.2"
-      }
-    },
-    {
-      "name": "@zhin.js/plugin-roulette",
-      "displayName": "plugin-roulette",
-      "description": "Group members take turns pulling the trigger; each group can turn on a mute penalty for the loser.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "0.1.27",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-roulette",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "roulette",
-        "party-game",
-        "俄罗斯轮盘"
-      ],
-      "lastUpdate": "2026-12-04T09:31:07.881Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "俄罗斯轮盘：群里多人轮流扣动扳机，弹巢里只有一发子弹，中弹的人输。接入游戏大厅，战绩和排行由 @zhin.js/plugin-game-hub 统一展示。每个群可以单独开启「输家禁言」惩罚，默认关闭。\nyaml\nconfigVersion: 2\nplugins:\n  game-hub: \"@zhin.js/plugin-game-hub\"\n  roulette: \"@zhin.js/plugin-",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/middleware": "^1.1.24",
-        "@zhin.js/schedule-feature": "^1.1.21"
-      }
-    },
-    {
-      "name": "@zhin.js/plugin-dungeon-expedition",
-      "displayName": "plugin-dungeon-expedition",
-      "description": "A 1–4 player turn-based dungeon run that can be resumed and replayed deterministically.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.1.38",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-dungeon-expedition",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "dungeon",
-        "multiplayer",
-        "roguelike",
-        "地牢"
-      ],
-      "lastUpdate": "2026-12-04T09:28:02.648Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "多人、可恢复、确定性回放的 Zhin.js 地牢远征游戏。这个插件既是可玩的\n1-4 人回合游戏，也是 @zhin.js/game-kit 的稳定性验收样本。\nbash\npnpm add @zhin.js/plugin-dungeon-expedition\n将插件加入 Zhin 配置后，可通过 地牢、地牢远征 或 dungeon 进入（不带指令前缀的写法；适配器配置了 commandPrefix，",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/middleware": "^1.1.24"
-      }
-    },
-    {
-      "name": "@zhin.js/plugin-dice-duel",
-      "displayName": "plugin-dice-duel",
-      "description": "Two players roll dice and compare, best of three.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.1.38",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-dice-duel",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "dice",
-        "duel",
-        "骰子"
-      ],
-      "lastUpdate": "2026-12-04T09:28:34.705Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "骰子对决插件：双方掷骰比大小，三局两胜。\nyaml\nconfigVersion: 2\nplugins:\n  dice-duel: \"@zhin.js/plugin-dice-duel\"\ndatabase:\n  dialect: sqlite\n  filename: ./data/zhin.db\n| 命令 | 说明 |\n|------|------|\n| /骰子 | 帮助与频道状态 |\n| /骰子 ",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/middleware": "^1.1.24"
-      }
-    },
-    {
-      "name": "@zhin.js/plugin-nettools",
-      "displayName": "plugin-nettools",
-      "description": "Multi-region ping, RDAP whois, DNS-over-HTTPS lookups and domain price comparison, no API keys.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "0.2.2",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-nettools",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "ping",
-        "whois",
-        "dns",
-        "domain"
-      ],
-      "lastUpdate": "2026-12-04T09:30:50.865Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Network tools for Zhin.js: multi-region ping, RDAP whois, DNS-over-HTTPS lookups and domain price comparison. Platform-agnostic, keyless (every upstream API is public), with per-user cooldown, an SSRF",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/command": "^1.5.2"
-      }
-    },
-    {
-      "name": "@zhin.js/mcp-feature",
-      "displayName": "mcp-feature",
-      "description": "Convention-based MCP client Feature for Zhin Plugin Runtime",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.2.1",
-      "npm": "https://www.npmjs.com/package/@zhin.js/mcp-feature",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [],
-      "lastUpdate": "2026-11-21T12:31:58.782Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "下一代 MCP Client Feature。它从 mcps/<name>/index.ts 发现 provider-neutral client definition，并将连接实例的创建、启动、调用和销毁绑定到 Plugin owner 与 generation lease。\ntext\nmcps/\n├── filesystem/index.ts\n└── memory/index.ts\n只发现一级",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {}
-    },
-    {
-      "name": "@zhin.js/testing",
-      "displayName": "testing",
-      "description": "Real Plugin Runtime integration fixtures with synthetic IM endpoints",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.0.13",
-      "npm": "https://www.npmjs.com/package/@zhin.js/testing",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [],
-      "lastUpdate": "2026-11-24T07:29:48.146Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "The kit has two layers: typed fakes for fast unit tests (no as never, below), and\nPluginTestKit for integration tests through the real Plugin Runtime (the rest of this file).\nsh\npnpm add -D @zhin.js/t",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.0",
-        "@zhin.js/tool": "^1.1.26",
-        "@zhin.js/runtime": "^1.8.0"
-      }
-    },
-    {
-      "name": "@zhin.js/plugin-answers",
-      "displayName": "plugin-answers",
-      "description": "The Book of Answers, fun either-or questions and a driving-theory quiz, all original content.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "0.0.27",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-answers",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "book-of-answers",
-        "quiz",
-        "fun"
-      ],
-      "lastUpdate": "2026-12-04T09:28:24.855Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "群聊小玩具合集：答案之书、好无聊趣味选择题和科目一交规小测。不依赖任何平台专属 API，所有适配器都能用。\n题库、答案和解析都是本仓库原创内容（MIT），没有从任何第三方题库、书籍或机器人项目复制。\nbash\npnpm exec zhin install @zhin.js/plugin-answers\n在应用目录运行安装命令，会安装依赖并挂载到主配置 plugins 映射，实例名为 answers",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/middleware": "^1.1.24"
-      }
-    },
-    {
-      "name": "@zhin.js/plugin-guess-number",
-      "displayName": "plugin-guess-number",
-      "description": "Find the secret number from 1 to 100 in seven tries.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.1.38",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-guess-number",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "guess-number",
-        "puzzle",
-        "猜数字"
-      ],
-      "lastUpdate": "2026-12-04T09:29:02.642Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "猜数字小游戏：在 1100 范围内七步内猜中神秘数。\nyaml\nconfigVersion: 2\nplugins:\n  guess-number: \"@zhin.js/plugin-guess-number\"\ndatabase:\n  dialect: sqlite\n  filename: ./data/zhin.db\n| 命令 | 说明 |\n|------|------|\n| /猜数 | 帮助与频",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/middleware": "^1.1.24"
-      }
-    },
-    {
-      "name": "@zhin.js/plugin-60s",
-      "displayName": "plugin-60s",
-      "description": "Daily news, weather, trending lists, quotes and more — 17 tools for commands and the AI.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.1.28",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-60s",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "60s",
-        "news",
-        "weather",
-        "hot-search"
-      ],
-      "lastUpdate": "2026-12-04T09:28:56.539Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "60s API 聚合插件 —— 基于 60s 项目，为 Zhin.js 提供 17 种实用 API 工具。\n每个功能同时注册为 聊天命令 和 AI 工具，支持命令触发和 AI Agent 智能调用。\nbash\npnpm exec zhin install @zhin.js/plugin-60s\n在应用目录运行安装命令，会安装依赖并挂载到 主配置 plugins 映射，实例名为 60s。在 zhin",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/command": "^1.5.2"
-      }
-    },
-    {
-      "name": "@zhin.js/plugin-idiom-chain",
-      "displayName": "plugin-idiom-chain",
-      "description": "Chinese four-character idiom chaining with same-sound or same-character rules and a built-in dictionary.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.1.38",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-idiom-chain",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "idiom",
-        "word-chain",
-        "成语接龙"
-      ],
-      "lastUpdate": "2026-12-04T09:30:07.108Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "成语接龙插件：支持同音 / 同字接龙，内置词库。\nyaml\nconfigVersion: 2\nplugins:\n  idiom-chain: \"@zhin.js/plugin-idiom-chain\"\ndatabase:\n  dialect: sqlite\n  filename: ./data/zhin.db\n| 命令 | 说明 |\n|------|------|\n| /接龙 | 帮助与频道状态 ",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/middleware": "^1.1.24"
-      }
-    },
-    {
-      "name": "@zhin.js/plugin-repeater",
-      "displayName": "plugin-repeater",
-      "description": "Echoes a message when several group members repeat it in a row.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.1.38",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-repeater",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "repeater",
-        "echo",
-        "复读机"
-      ],
-      "lastUpdate": "2026-12-04T09:28:24.134Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "复读机插件 —— 当群内连续多人发送相同消息时，Bot 自动跟读。\nbash\npnpm exec zhin install @zhin.js/plugin-repeater\n在应用目录运行安装命令，会安装依赖并挂载到 主配置 plugins 映射，实例名为 repeater。在 zhin.config.yml 的实例节点修改配置：\nyaml\nconfigVersion: 2\nplugins:\n  ",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/middleware": "^1.1.24"
-      }
-    },
-    {
-      "name": "@zhin.js/plugin-rss",
-      "displayName": "plugin-rss",
-      "description": "Subscribe to RSS / Atom feeds and push new items to groups or private chats.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "1.1.28",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-rss",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "rss",
-        "atom",
-        "feed",
-        "subscription"
-      ],
-      "lastUpdate": "2026-12-04T09:28:56.031Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "RSS/Atom 订阅推送插件 —— 订阅 feed 源，自动轮询并推送新内容到群聊或私聊。\nbash\npnpm exec zhin install @zhin.js/plugin-rss\n在应用目录运行安装命令，会安装依赖并挂载到 主配置 plugins 映射，实例名为 rss。在 zhin.config.yml 的实例节点修改配置：\nyaml\nconfigVersion: 2\nplugins:",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/page": "^1.3.1",
-        "@zhin.js/tool": "^1.1.27",
-        "@zhin.js/skill": "^1.1.22",
-        "@zhin.js/command": "^1.5.2"
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "@zhin.js/core": "^1.15.7",
+        "@zhin.js/page": "^1.3.6",
+        "@zhin.js/adapter": "^1.6.7",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/console-ui": "^1.3.1",
+        "@zhin.js/console-contract": "^1.5.2"
       }
     },
     {
@@ -2584,7 +2220,7 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.1.41",
+      "version": "1.1.47",
       "npm": "https://www.npmjs.com/package/@zhin.js/service-activity-feedback",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
@@ -2594,7 +2230,7 @@
         "reactions",
         "ai-status"
       ],
-      "lastUpdate": "2026-12-04T09:27:33.304Z",
+      "lastUpdate": "2026-12-14T11:14:46.768Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -2605,74 +2241,8 @@
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/agent": "^1.11.1"
-      }
-    },
-    {
-      "name": "@zhin.js/process-monitor",
-      "displayName": "process-monitor",
-      "description": "Records starts, restarts and crashes, with a status command and a Console panel for memory and uptime.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "feature",
-      "version": "1.1.27",
-      "npm": "https://www.npmjs.com/package/@zhin.js/process-monitor",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "monitoring",
-        "process",
-        "uptime",
-        "restart"
-      ],
-      "lastUpdate": "2026-12-04T09:29:03.039Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "Zhin Plugin Runtime 的进程启动检测与状态查询插件。\n- 通过 data/process-state.json 记录启动 PID、启动时间、正常退出标记、重启次数和崩溃次数。\n- process-status Command 返回当前 PID、运行时长、内存和累计统计；Agent Tool 位于 skills/process-monitor/tools/process-statu",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/page": "^1.3.1",
-        "@zhin.js/command": "^1.5.2"
-      }
-    },
-    {
-      "name": "@zhin.js/plugin-bilibili",
-      "displayName": "plugin-bilibili",
-      "description": "Live-start alerts and new dynamics from UP hosts, pushed to private chats, groups or channels.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "util",
-      "version": "0.2.2",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-bilibili",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "bilibili",
-        "subscription",
-        "live-alert"
-      ],
-      "lastUpdate": "2026-12-04T09:28:28.892Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "订阅 B 站（哔哩哔哩）UP 主的开播提醒和新动态，推送到订阅所在的私聊、群聊或频道。与平台无关：任何接入了 OutboundHost 的适配器都可以用。\nSubscribe to Bilibili live starts and UP dynamics per conversation. Platform-agnostic: works with any adapter that exposes",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/command": "^1.5.2"
+        "zhin.js": "^1.11.8",
+        "@zhin.js/agent": "^1.11.7"
       }
     },
     {
@@ -2682,7 +2252,7 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.1.29",
+      "version": "1.1.35",
       "npm": "https://www.npmjs.com/package/@zhin.js/plugin-lottery",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
@@ -2693,7 +2263,7 @@
         "ssq",
         "dlt"
       ],
-      "lastUpdate": "2026-12-04T09:28:20.902Z",
+      "lastUpdate": "2026-12-14T11:18:33.662Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -2704,79 +2274,79 @@
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/page": "^1.3.1",
-        "@zhin.js/agent": "^1.11.1",
-        "@zhin.js/command": "^1.5.2"
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "@zhin.js/page": "^1.3.6",
+        "@zhin.js/agent": "^1.11.7",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/console-ui": "^1.3.1"
       }
     },
     {
-      "name": "@zhin.js/plugin-short-url",
-      "displayName": "plugin-short-url",
-      "description": "Shorten links and expand them, checking every redirect hop for safety.",
+      "name": "@zhin.js/plugin-blackjack",
+      "displayName": "plugin-blackjack",
+      "description": "Blackjack with hit / stand buttons, integrated with the game hub and its stats.",
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.1.28",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-short-url",
+      "version": "1.1.44",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-blackjack",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [
         "zhin.js",
-        "short-url",
-        "url-shortener",
-        "短链接"
+        "blackjack",
+        "card-game",
+        "21点"
       ],
-      "lastUpdate": "2026-12-04T09:29:56.237Z",
+      "lastUpdate": "2026-12-14T11:15:13.712Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
       },
-      "readme": "Zhin.js plugin for short-url functionality.\nbash\npnpm exec zhin install @zhin.js/plugin-short-url\nRun the installation command from your application directory. It installs the package and mounts the s",
+      "readme": "QQ 群友好的 21 点（Blackjack） 插件：要牌 / 停牌按钮，支持游戏大厅与 /战绩 统计。\n- /21点 开始、/二十一点 开始、/玩二十一点 开始 — 新局（/ 为适配器配置的指令前缀，未配置时不带）\n- 21点 要牌 / 21点 停牌 — 对局中要牌 / 停牌（也可点按钮）\n- 短口令 21点、二十一点 只认整句口令或口令加已知动作：二十一点 开会 是普通聊天，不会开游戏\n- /",
       "license": "MIT",
       "engines": {
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/page": "^1.3.1",
-        "@zhin.js/command": "^1.5.2"
+        "zhin.js": "^1.11.8",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/middleware": "^1.1.28"
       }
     },
     {
-      "name": "@zhin.js/plugin-game-hub",
-      "displayName": "plugin-game-hub",
-      "description": "Lists the loaded mini-games with quick start, personal stats and leaderboards.",
+      "name": "@zhin.js/plugin-dungeon-expedition",
+      "displayName": "plugin-dungeon-expedition",
+      "description": "A 1–4 player turn-based dungeon run that can be resumed and replayed deterministically.",
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.1.38",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-game-hub",
+      "version": "1.1.44",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-dungeon-expedition",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [
         "zhin.js",
-        "game-hub",
-        "leaderboard",
-        "stats",
-        "游戏大厅"
+        "dungeon",
+        "multiplayer",
+        "roguelike",
+        "地牢"
       ],
-      "lastUpdate": "2026-12-04T09:28:34.388Z",
+      "lastUpdate": "2026-12-14T11:15:17.701Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
       },
-      "readme": "Plugin Runtime 游戏大厅：聚合展示当前 generation 已注册的小游戏插件（GameIndex 投影）、个人战绩与排行榜。\n- 聊天命令：\n  - games [action]：列出已加载的小游戏插件及快捷开局提示。\n  - 战绩：查询当前用户在各小游戏中的胜负与积分统计。\n  - 排行 [游戏名]：查看指定小游戏的积分排行榜。\n- AI Skill 与 Tool：\n  - s",
+      "readme": "多人、可恢复、确定性回放的 Zhin.js 地牢远征游戏。这个插件既是可玩的\n1-4 人回合游戏，也是 @zhin.js/game-kit 的稳定性验收样本。\nbash\npnpm add @zhin.js/plugin-dungeon-expedition\n将插件加入 Zhin 配置后，可通过 地牢、地牢远征 或 dungeon 进入（不带指令前缀的写法；适配器配置了 commandPrefix，",
       "license": "MIT",
       "engines": {
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/page": "^1.3.1",
-        "@zhin.js/tool": "^1.1.27",
-        "@zhin.js/skill": "^1.1.22",
-        "@zhin.js/command": "^1.5.2"
+        "zhin.js": "^1.11.8",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/middleware": "^1.1.28"
       }
     },
     {
@@ -2786,7 +2356,7 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.0.25",
+      "version": "1.0.30",
       "npm": "https://www.npmjs.com/package/@zhin.js/plugin-reminder",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
@@ -2796,7 +2366,7 @@
         "schedule",
         "提醒"
       ],
-      "lastUpdate": "2026-12-04T09:28:52.728Z",
+      "lastUpdate": "2026-12-14T11:15:09.537Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -2807,82 +2377,281 @@
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/page": "^1.3.1",
-        "@zhin.js/tool": "^1.1.27",
-        "@zhin.js/skill": "^1.1.22",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/schedule-feature": "^1.1.21"
+        "zhin.js": "^1.11.8",
+        "@zhin.js/page": "^1.3.6",
+        "@zhin.js/tool": "^1.1.31",
+        "@zhin.js/skill": "^1.1.26",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/schedule-feature": "^1.1.25"
       }
     },
     {
-      "name": "@zhin.js/plugin-tic-tac-toe",
-      "displayName": "plugin-tic-tac-toe",
-      "description": "Two-player tic-tac-toe on any platform, with buttons or 1–9 text moves.",
+      "name": "@zhin.js/plugin-60s",
+      "displayName": "plugin-60s",
+      "description": "Daily news, weather, trending lists, quotes and more — 17 tools for commands and the AI.",
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.1.38",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-tic-tac-toe",
+      "version": "1.1.32",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-60s",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [
         "zhin.js",
-        "tic-tac-toe",
-        "board-game",
-        "井字棋"
+        "60s",
+        "news",
+        "weather",
+        "hot-search"
       ],
-      "lastUpdate": "2026-12-04T09:28:53.786Z",
+      "lastUpdate": "2026-12-14T11:14:51.721Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
       },
-      "readme": "跨平台井字棋插件，基于 Zhin.js interactive 消息段（按钮）与文本降级（1–9 落子）。\nyaml\nconfigVersion: 2\nplugins:\n  tic-tac-toe: \"@zhin.js/plugin-tic-tac-toe\"\ndatabase:\n  dialect: sqlite\n  filename: ./data/zhin.db\n| 命令 | 说明 |\n|--",
+      "readme": "60s API 聚合插件 —— 基于 60s 项目，为 Zhin.js 提供 17 种实用 API 工具。\n每个功能同时注册为 聊天命令 和 AI 工具，支持命令触发和 AI Agent 智能调用。\nbash\npnpm exec zhin install @zhin.js/plugin-60s\n在应用目录运行安装命令，会安装依赖并挂载到 主配置 plugins 映射，实例名为 60s。在 zhin",
       "license": "MIT",
       "engines": {
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/middleware": "^1.1.24"
+        "zhin.js": "^1.11.8",
+        "@zhin.js/command": "^1.5.6"
       }
     },
     {
-      "name": "@zhin.js/plugin-ledger",
-      "displayName": "plugin-ledger",
-      "description": "Per-user expense records with daily, weekly and monthly category summaries, amounts hidden in groups, and an opt-in daily report.",
+      "name": "@zhin.js/service-typesafe",
+      "displayName": "service-typesafe",
+      "description": "Connects TypeSafe Choice and Score decision models to the inference runtime.",
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.0.15",
-      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-ledger",
+      "version": "1.0.37",
+      "npm": "https://www.npmjs.com/package/@zhin.js/service-typesafe",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
       "tags": [
         "zhin.js",
-        "ledger",
-        "expense",
-        "bookkeeping",
-        "记账"
+        "typesafe",
+        "decision-model",
+        "inference"
       ],
-      "lastUpdate": "2026-12-04T09:28:46.123Z",
+      "lastUpdate": "2026-12-14T11:16:47.612Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
       },
-      "readme": "@zhin.js/plugin-ledger 是个人消费账本：按用户隔离保存每笔消费，按今日、本周、本月汇总并给出分类明细；群聊中不显示金额；可订阅每日私信日报。不依赖 AI。\nbash\npnpm add @zhin.js/command @zhin.js/schedule-feature\nzhin install @zhin.js/plugin-ledger\n在项目根 package.json#",
+      "readme": "Publishes the real TypeSafe Choice, Score and Noul protocol for Zhin's operation-bound inference runtime. It does not turn chat JSON into a decision model.\nsh\npnpm add @zhin.js/service-typesafe\nRegist",
       "license": "MIT",
       "engines": {
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/page": "^1.3.1",
-        "@zhin.js/tool": "^1.1.27",
-        "@zhin.js/skill": "^1.1.22",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/schedule-feature": "^1.1.21"
+        "zhin.js": "^1.11.8"
+      }
+    },
+    {
+      "name": "@zhin.js/process-monitor",
+      "displayName": "process-monitor",
+      "description": "Records starts, restarts and crashes, with a status command and a Console panel for memory and uptime.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "feature",
+      "version": "1.1.33",
+      "npm": "https://www.npmjs.com/package/@zhin.js/process-monitor",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "monitoring",
+        "process",
+        "uptime",
+        "restart"
+      ],
+      "lastUpdate": "2026-12-14T11:14:44.199Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Zhin Plugin Runtime 的进程启动检测与状态查询插件。\n- 通过 data/process-state.json 记录启动 PID、启动时间、正常退出标记、重启次数和崩溃次数。\n- process-status Command 返回当前 PID、运行时长、内存和累计统计；Agent Tool 位于 skills/process-monitor/tools/process-statu",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "@zhin.js/page": "^1.3.6",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/console-ui": "^1.3.1"
+      }
+    },
+    {
+      "name": "@zhin.js/plugin-code-runner",
+      "displayName": "plugin-code-runner",
+      "description": "Runs JavaScript, Python and other snippets in a sandbox with a timeout.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "1.2.10",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-code-runner",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "code-runner",
+        "sandbox",
+        "javascript",
+        "python"
+      ],
+      "lastUpdate": "2026-12-14T11:15:34.102Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Zhin.js plugin for code-runner functionality.\nbash\npnpm exec zhin install @zhin.js/plugin-code-runner\nRun the installation command from your application directory. It installs the package and mounts t",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "zhin.js": "^1.11.8",
+        "@zhin.js/command": "^1.5.6"
+      }
+    },
+    {
+      "name": "@zhin.js/plugin-rss",
+      "displayName": "plugin-rss",
+      "description": "Subscribe to RSS / Atom feeds and push new items to groups or private chats.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "1.1.33",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-rss",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "rss",
+        "atom",
+        "feed",
+        "subscription"
+      ],
+      "lastUpdate": "2026-12-14T11:16:10.151Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "RSS/Atom 订阅推送插件 —— 订阅 feed 源，自动轮询并推送新内容到群聊或私聊。\nbash\npnpm exec zhin install @zhin.js/plugin-rss\n在应用目录运行安装命令，会安装依赖并挂载到 主配置 plugins 映射，实例名为 rss。在 zhin.config.yml 的实例节点修改配置：\nyaml\nconfigVersion: 2\nplugins:",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "zhin.js": "^1.11.8",
+        "@zhin.js/page": "^1.3.6",
+        "@zhin.js/tool": "^1.1.31",
+        "@zhin.js/skill": "^1.1.26",
+        "@zhin.js/command": "^1.5.6"
+      }
+    },
+    {
+      "name": "@zhin.js/plugin-guess-number",
+      "displayName": "plugin-guess-number",
+      "description": "Find the secret number from 1 to 100 in seven tries.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "1.1.44",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-guess-number",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "guess-number",
+        "puzzle",
+        "猜数字"
+      ],
+      "lastUpdate": "2026-12-14T11:15:16.763Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "猜数字小游戏：在 1100 范围内七步内猜中神秘数。\nyaml\nconfigVersion: 2\nplugins:\n  guess-number: \"@zhin.js/plugin-guess-number\"\ndatabase:\n  dialect: sqlite\n  filename: ./data/zhin.db\n| 命令 | 说明 |\n|------|------|\n| /猜数 | 帮助与频",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "zhin.js": "^1.11.8",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/middleware": "^1.1.28"
+      }
+    },
+    {
+      "name": "@zhin.js/plugin-nettools",
+      "displayName": "plugin-nettools",
+      "description": "Multi-region ping, RDAP whois, DNS-over-HTTPS lookups and domain price comparison, no API keys.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "0.2.6",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-nettools",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "ping",
+        "whois",
+        "dns",
+        "domain"
+      ],
+      "lastUpdate": "2026-12-14T11:15:34.932Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Network tools for Zhin.js: multi-region ping, RDAP whois, DNS-over-HTTPS lookups and domain price comparison. Platform-agnostic, keyless (every upstream API is public), with per-user cooldown, an SSRF",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "zhin.js": "^1.11.8",
+        "@zhin.js/command": "^1.5.6"
+      }
+    },
+    {
+      "name": "@zhin.js/plugin-roulette",
+      "displayName": "plugin-roulette",
+      "description": "Group members take turns pulling the trigger; each group can turn on a mute penalty for the loser.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "0.1.33",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-roulette",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "roulette",
+        "party-game",
+        "俄罗斯轮盘"
+      ],
+      "lastUpdate": "2026-12-14T11:17:36.133Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "俄罗斯轮盘：群里多人轮流扣动扳机，弹巢里只有一发子弹，中弹的人输。接入游戏大厅，战绩和排行由 @zhin.js/plugin-game-hub 统一展示。每个群可以单独开启「输家禁言」惩罚，默认关闭。\nyaml\nconfigVersion: 2\nplugins:\n  game-hub: \"@zhin.js/plugin-game-hub\"\n  roulette: \"@zhin.js/plugin-",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "zhin.js": "^1.11.8",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/middleware": "^1.1.28",
+        "@zhin.js/schedule-feature": "^1.1.25"
       }
     },
     {
@@ -2892,7 +2661,7 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.1.38",
+      "version": "1.1.44",
       "npm": "https://www.npmjs.com/package/@zhin.js/plugin-music",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
@@ -2902,7 +2671,7 @@
         "qq-music",
         "netease-music"
       ],
-      "lastUpdate": "2026-12-04T09:28:21.216Z",
+      "lastUpdate": "2026-12-14T11:16:00.700Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -2913,10 +2682,247 @@
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/component": "^1.2.2",
-        "@zhin.js/middleware": "^1.1.24"
+        "zhin.js": "^1.11.8",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/component": "^1.2.6",
+        "@zhin.js/middleware": "^1.1.28"
+      }
+    },
+    {
+      "name": "@zhin.js/plugin-dice-duel",
+      "displayName": "plugin-dice-duel",
+      "description": "Two players roll dice and compare, best of three.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "1.1.44",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-dice-duel",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "dice",
+        "duel",
+        "骰子"
+      ],
+      "lastUpdate": "2026-12-14T11:14:44.422Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "骰子对决插件：双方掷骰比大小，三局两胜。\nyaml\nconfigVersion: 2\nplugins:\n  dice-duel: \"@zhin.js/plugin-dice-duel\"\ndatabase:\n  dialect: sqlite\n  filename: ./data/zhin.db\n| 命令 | 说明 |\n|------|------|\n| /骰子 | 帮助与频道状态 |\n| /骰子 ",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "zhin.js": "^1.11.8",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/middleware": "^1.1.28"
+      }
+    },
+    {
+      "name": "@zhin.js/plugin-bilibili",
+      "displayName": "plugin-bilibili",
+      "description": "Live-start alerts and new dynamics from UP hosts, pushed to private chats, groups or channels.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "0.2.6",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-bilibili",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "bilibili",
+        "subscription",
+        "live-alert"
+      ],
+      "lastUpdate": "2026-12-14T11:18:08.610Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "订阅 B 站（哔哩哔哩）UP 主的开播提醒和新动态，推送到订阅所在的私聊、群聊或频道。与平台无关：任何接入了 OutboundHost 的适配器都可以用。\nSubscribe to Bilibili live starts and UP dynamics per conversation. Platform-agnostic: works with any adapter that exposes",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "zhin.js": "^1.11.8",
+        "@zhin.js/command": "^1.5.6"
+      }
+    },
+    {
+      "name": "@zhin.js/plugin-answers",
+      "displayName": "plugin-answers",
+      "description": "The Book of Answers, fun either-or questions and a driving-theory quiz, all original content.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "0.0.33",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-answers",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "book-of-answers",
+        "quiz",
+        "fun"
+      ],
+      "lastUpdate": "2026-12-14T11:15:28.864Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "群聊小玩具合集：答案之书、好无聊趣味选择题和科目一交规小测。不依赖任何平台专属 API，所有适配器都能用。\n题库、答案和解析都是本仓库原创内容（MIT），没有从任何第三方题库、书籍或机器人项目复制。\nbash\npnpm exec zhin install @zhin.js/plugin-answers\n在应用目录运行安装命令，会安装依赖并挂载到主配置 plugins 映射，实例名为 answers",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "zhin.js": "^1.11.8",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/middleware": "^1.1.28"
+      }
+    },
+    {
+      "name": "@zhin.js/plugin-repeater",
+      "displayName": "plugin-repeater",
+      "description": "Echoes a message when several group members repeat it in a row.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "1.1.44",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-repeater",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "repeater",
+        "echo",
+        "复读机"
+      ],
+      "lastUpdate": "2026-12-14T11:17:40.063Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "复读机插件 —— 当群内连续多人发送相同消息时，Bot 自动跟读。\nbash\npnpm exec zhin install @zhin.js/plugin-repeater\n在应用目录运行安装命令，会安装依赖并挂载到 主配置 plugins 映射，实例名为 repeater。在 zhin.config.yml 的实例节点修改配置：\nyaml\nconfigVersion: 2\nplugins:\n  ",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "zhin.js": "^1.11.8",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/middleware": "^1.1.28"
+      }
+    },
+    {
+      "name": "@zhin.js/plugin-short-url",
+      "displayName": "plugin-short-url",
+      "description": "Shorten links and expand them, checking every redirect hop for safety.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "1.1.33",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-short-url",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "short-url",
+        "url-shortener",
+        "短链接"
+      ],
+      "lastUpdate": "2026-12-14T11:16:39.645Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Zhin.js plugin for short-url functionality.\nbash\npnpm exec zhin install @zhin.js/plugin-short-url\nRun the installation command from your application directory. It installs the package and mounts the s",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "zhin.js": "^1.11.8",
+        "@zhin.js/page": "^1.3.6",
+        "@zhin.js/command": "^1.5.6"
+      }
+    },
+    {
+      "name": "@zhin.js/plugin-ledger",
+      "displayName": "plugin-ledger",
+      "description": "Per-user expense records with daily, weekly and monthly category summaries, amounts hidden in groups, and an opt-in daily report.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "1.0.20",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-ledger",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "ledger",
+        "expense",
+        "bookkeeping",
+        "记账"
+      ],
+      "lastUpdate": "2026-12-14T11:16:21.373Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "@zhin.js/plugin-ledger 是个人消费账本：按用户隔离保存每笔消费，按今日、本周、本月汇总并给出分类明细；群聊中不显示金额；可订阅每日私信日报。不依赖 AI。\nbash\npnpm add @zhin.js/command @zhin.js/schedule-feature\nzhin install @zhin.js/plugin-ledger\n在项目根 package.json#",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "zhin.js": "^1.11.8",
+        "@zhin.js/page": "^1.3.6",
+        "@zhin.js/tool": "^1.1.31",
+        "@zhin.js/skill": "^1.1.26",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/schedule-feature": "^1.1.25"
+      }
+    },
+    {
+      "name": "@zhin.js/plugin-game-hub",
+      "displayName": "plugin-game-hub",
+      "description": "Lists the loaded mini-games with quick start, personal stats and leaderboards.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "1.1.44",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-game-hub",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "game-hub",
+        "leaderboard",
+        "stats",
+        "游戏大厅"
+      ],
+      "lastUpdate": "2026-12-14T11:16:28.970Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "Plugin Runtime 游戏大厅：聚合展示当前 generation 已注册的小游戏插件（GameIndex 投影）、个人战绩与排行榜。\n- 聊天命令：\n  - games [action]：列出已加载的小游戏插件及快捷开局提示。\n  - 战绩：查询当前用户在各小游戏中的胜负与积分统计。\n  - 排行 [游戏名]：查看指定小游戏的积分排行榜。\n- AI Skill 与 Tool：\n  - s",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "zhin.js": "^1.11.8",
+        "@zhin.js/page": "^1.3.6",
+        "@zhin.js/tool": "^1.1.31",
+        "@zhin.js/skill": "^1.1.26",
+        "@zhin.js/command": "^1.5.6"
       }
     },
     {
@@ -2926,7 +2932,7 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.1.38",
+      "version": "1.1.44",
       "npm": "https://www.npmjs.com/package/@zhin.js/plugin-word-riddle",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
@@ -2936,7 +2942,7 @@
         "word-game",
         "猜谜"
       ],
-      "lastUpdate": "2026-12-04T09:29:25.567Z",
+      "lastUpdate": "2026-12-14T11:14:00.077Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -2947,9 +2953,42 @@
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/middleware": "^1.1.24"
+        "zhin.js": "^1.11.8",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/middleware": "^1.1.28"
+      }
+    },
+    {
+      "name": "@zhin.js/plugin-tic-tac-toe",
+      "displayName": "plugin-tic-tac-toe",
+      "description": "Two-player tic-tac-toe on any platform, with buttons or 1–9 text moves.",
+      "author": "GitHub Actions",
+      "isOfficial": true,
+      "category": "util",
+      "version": "1.1.44",
+      "npm": "https://www.npmjs.com/package/@zhin.js/plugin-tic-tac-toe",
+      "github": "git+https://github.com/zhinjs/zhin.git",
+      "homepage": "https://github.com/zhinjs/zhin#readme",
+      "tags": [
+        "zhin.js",
+        "tic-tac-toe",
+        "board-game",
+        "井字棋"
+      ],
+      "lastUpdate": "2026-12-14T11:16:43.069Z",
+      "downloads": {
+        "weekly": 0,
+        "monthly": 0
+      },
+      "readme": "跨平台井字棋插件，基于 Zhin.js interactive 消息段（按钮）与文本降级（1–9 落子）。\nyaml\nconfigVersion: 2\nplugins:\n  tic-tac-toe: \"@zhin.js/plugin-tic-tac-toe\"\ndatabase:\n  dialect: sqlite\n  filename: ./data/zhin.db\n| 命令 | 说明 |\n|--",
+      "license": "MIT",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "peerDependencies": {
+        "zhin.js": "^1.11.8",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/middleware": "^1.1.28"
       }
     },
     {
@@ -2959,7 +2998,7 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.1.38",
+      "version": "1.1.45",
       "npm": "https://www.npmjs.com/package/@zhin.js/plugin-content-moderation",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
@@ -2969,7 +3008,7 @@
         "content-safety",
         "filter"
       ],
-      "lastUpdate": "2026-12-04T09:28:12.000Z",
+      "lastUpdate": "2026-12-14T11:15:50.177Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -2980,11 +3019,13 @@
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/page": "^1.3.1",
-        "@zhin.js/tool": "^1.1.27",
-        "@zhin.js/skill": "^1.1.22",
-        "@zhin.js/middleware": "^1.1.24"
+        "react": "^19.0.0",
+        "zhin.js": "^1.11.8",
+        "@zhin.js/page": "^1.3.6",
+        "@zhin.js/tool": "^1.1.31",
+        "@zhin.js/skill": "^1.1.26",
+        "@zhin.js/console-ui": "^1.3.1",
+        "@zhin.js/middleware": "^1.1.28"
       }
     },
     {
@@ -2994,7 +3035,7 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "0.2.2",
+      "version": "0.2.6",
       "npm": "https://www.npmjs.com/package/@zhin.js/plugin-earthquake",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
@@ -3005,7 +3046,7 @@
         "usgs",
         "地震"
       ],
-      "lastUpdate": "2026-12-04T09:28:44.003Z",
+      "lastUpdate": "2026-12-14T11:14:27.069Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -3016,8 +3057,8 @@
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/command": "^1.5.2"
+        "zhin.js": "^1.11.8",
+        "@zhin.js/command": "^1.5.6"
       }
     },
     {
@@ -3027,7 +3068,7 @@
       "author": "GitHub Actions",
       "isOfficial": true,
       "category": "util",
-      "version": "1.1.38",
+      "version": "1.1.44",
       "npm": "https://www.npmjs.com/package/@zhin.js/plugin-text-adventure",
       "github": "git+https://github.com/zhinjs/zhin.git",
       "homepage": "https://github.com/zhinjs/zhin#readme",
@@ -3037,7 +3078,7 @@
         "interactive-fiction",
         "文字冒险"
       ],
-      "lastUpdate": "2026-12-04T09:28:22.535Z",
+      "lastUpdate": "2026-12-14T11:15:49.456Z",
       "downloads": {
         "weekly": 0,
         "monthly": 0
@@ -3048,9 +3089,9 @@
         "node": ">=22.19.0"
       },
       "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/command": "^1.5.2",
-        "@zhin.js/middleware": "^1.1.24"
+        "zhin.js": "^1.11.8",
+        "@zhin.js/command": "^1.5.6",
+        "@zhin.js/middleware": "^1.1.28"
       }
     },
     {
@@ -3076,50 +3117,17 @@
         "node": "^20.19.0 || >=22.12.0"
       },
       "peerDependencies": {}
-    },
-    {
-      "name": "@zhin.js/adapter-bilibili-live",
-      "displayName": "bilibili-live",
-      "description": "Bilibili live danmaku adapter (experimental): reads danmaku in your own live room and replies once per danmaku window.",
-      "author": "GitHub Actions",
-      "isOfficial": true,
-      "category": "adapter",
-      "version": "0.1.22",
-      "npm": "https://www.npmjs.com/package/@zhin.js/adapter-bilibili-live",
-      "github": "git+https://github.com/zhinjs/zhin.git",
-      "homepage": "https://github.com/zhinjs/zhin#readme",
-      "tags": [
-        "zhin.js",
-        "bilibili",
-        "live-streaming",
-        "danmaku"
-      ],
-      "lastUpdate": "2026-12-04T09:27:09.334Z",
-      "downloads": {
-        "weekly": 0,
-        "monthly": 0
-      },
-      "readme": "> Experimental — 基于 B 站直播 非官方 Web 接口（弹幕 WebSocket、msg/send），随时可能因平台改版失效；不进 stable smoke，接口与配置可能不兼容变更。\n账号由 BilibiliLiveAdapter 管理。Endpoint 直接继承实际 BilibiliLiveClient，保留原生方法与事件；框架生命周期、规范入站与发送经 endpointSp",
-      "license": "MIT",
-      "engines": {
-        "node": ">=22.19.0"
-      },
-      "peerDependencies": {
-        "zhin.js": "^1.11.1",
-        "@zhin.js/core": "^1.15.1",
-        "@zhin.js/adapter": "^1.6.2"
-      }
     }
   ],
   "stats": {
-    "total": 101,
-    "official": 101,
+    "total": 99,
+    "official": 99,
     "community": 0,
-    "adapters": 22,
+    "adapters": 21,
     "services": 5,
-    "utils": 73,
+    "utils": 72,
     "games": 0,
     "features": 1
   },
-  "updatedAt": "2026-12-10T21:45:25.622Z"
+  "updatedAt": "2026-12-15T00:08:17.375Z"
 }
